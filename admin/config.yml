@@ -16,7 +16,7 @@ collections:
     fields:
       - { label: "Title (ခေါင်းစဉ်)", name: "title", widget: "string" }
       - { label: "Publish Date (ရက်စွဲ)", name: "date", widget: "datetime" }
-      - { label: "Cover Photo (ပင်တိုင်မျက်နှာဖုံးပုံ)", name: "thumbnail", widget: "image", required: false }
+      - { label: "Cover Photo (ပင်တိုင်မျက်နှာဖုံးပုံ)", name: "thumbnail", widget: "image", required: false, hint: "1200×630 px အရွယ် အကောင်းဆုံး — ဖုန်းပုံကြီးရင် တင်ခင် ချုံ့ပါ" }
       - { label: "Video URL (YouTube ဗီဒီယိုလင့်ခ် - ထည့်လိုပါက)", name: "video_url", widget: "string", required: false, hint: "Paste YouTube link or embed URL here" }
       - { label: "Author (ရေးသူ/ထုတ်ပြန်သူ)", name: "author", widget: "string", default: "Htwe Oo Myanmar" }
       - label: "Category (မျိုးအစား)"
@@ -34,7 +34,7 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     fields:
       - { label: "Title / Caption (ပုံခေါင်းစဉ်)", name: "title", widget: "string", required: false }
-      - { label: "Photo (ဓာတ်ပုံ)", name: "image", widget: "image" }
+      - { label: "Photo (ဓာတ်ပုံ)", name: "image", widget: "image", hint: "ဓာတ်ပုံကြီးရင် တင်ခင် ချုံ့ပါ — ဖိုင်ကြီးရင် site လေးမယ်" }
 
   - name: "videos"
     label: "Featured Performances (Videos)"
@@ -60,12 +60,10 @@ collections:
         label: "Live Performance Schedule"
         file: "content/pages/schedule.md"
         fields:
-          - { label: "Badge Title (အပေါ်ဘက်တံဆိပ်)", name: "badge", widget: "string", default: "LIVE PERFORMANCE STAGE" }
-          - { label: "Section Title (ခေါင်းစဉ်ကြီး)", name: "title", widget: "string", default: "Live Performance Schedule" }
-          - { label: "Subtitle (ခေါင်းစဉ်ငယ်)", name: "subtitle", widget: "string", default: "Join Our Daily Traditional Marionette Show in Phnom Penh" }
-          - { label: "Showtime Label (အချိန်ခေါင်းစဉ်)", name: "showtime_label", widget: "string", default: "DAILY SHOWTIME" }
-          - { label: "Showtime Value (ပြသမည့်အချိန်)", name: "showtime_val", widget: "string", default: "3:00 PM (Local Time)" }
+          - { label: "Badge Title (အပေါ်ဘက်တံဆိပ်)", name: "badge", widget: "string", default: "VISIT & LEARN" }
+          - { label: "Section Title (ခေါင်းစဉ်ကြီး)", name: "title", widget: "string", default: "Learn With Us in Phnom Penh" }
+          - { label: "Subtitle (ခေါင်းစဉ်ငယ်)", name: "subtitle", widget: "string", default: "Workshops & school visits — contact us to arrange a session" }
           - { label: "Venue Label (နေရာခေါင်းစဉ်)", name: "venue_label", widget: "string", default: "VENUE LOCATION" }
           - { label: "Venue Address (လိပ်စာအပြည့်အစုံ)", name: "venue_val", widget: "text", default: "#8, Long Nget St. (258), Phnom Penh, Cambodia" }
-          - { label: "Ticket Button Text (လက်မှတ်ခလုတ်စာသား)", name: "ticket_text", widget: "string", default: "Reserve Tickets Online" }
-          - { label: "Ticket Button Link (လက်မှတ်ဝယ်ယူရန်လင့်ခ်)", name: "ticket_url", widget: "string", default: "https://www.theboxofficephnompenh.com/events" }
+          - { label: "Ticket Button Text (လက်မှတ်ခလုတ်စာသား)", name: "ticket_text", widget: "string", default: "Explore Visit & Learn" }
+          - { label: "Ticket Button Link (လက်မှတ်ဝယ်ယူရန်လင့်ခ်)", name: "ticket_url", widget: "string", default: "https://www.theboxofficephnompenh.com/" }
