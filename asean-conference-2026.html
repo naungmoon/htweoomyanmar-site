@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="author" content="Htwe Oo Myanmar" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+	<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Poppins:wght@300;400;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<link rel="apple-touch-icon" href="/images/htweoomyanmar-logo.png">
+	<title>ASEAN Puppetry Association 20th Anniversary Conference &mdash; U Khin Maung Htwe in Singapore | Htwe Oo Myanmar</title>
+	<link rel="icon" type="image/x-icon" href="/favicon.ico">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://htweoomyanmar.com/asean-conference-2026.html">
+	<meta property="og:title" content="ASEAN Puppetry Association 20th Anniversary Conference &mdash; U Khin Maung Htwe in Singapore">
+	<meta property="og:description" content="Art Director Khin Maung Htwe presents &lsquo;Yoke th&eacute;, String Puppetry in Myanmar: Past and Present&rsquo; &mdash; Saturday 12 December 2026, 1:25 PM, Singapore Chinese Cultural Centre.">
+	<meta property="og:image" content="https://htweoomyanmar.com/images/asean-conference-og.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="ASEAN Puppetry Association 20th Anniversary Conference, Singapore, 12 December 2026 &mdash; U Khin Maung Htwe, 1:25 PM">
+	<meta name="twitter:card" content="summary_large_image">
+	<style>
+		:root {
+			--primary-gold: #FFD700;
+			--crimson-red: #D2143A;
+			--royal-purple: #4A0E4E;
+			--deep-bg: #0d0f12;
+			--card-bg: rgba(255, 255, 255, 0.05);
+			--text-light: #f8f9fa;
+			--gofundme-green: #02a95c;
+			--navbar-bg: rgba(13, 15, 18, 0.95);
+			--footer-bg: #060708;
+			--modal-bg: #212529;
+			--modal-text: #f8f9fa;
+		}
+
+		/* Light Theme Variables */
+		[data-theme="light"] {
+			--primary-gold: #b8860b;
+			--crimson-red: #b30000;
+			--royal-purple: #3a0a3e;
+			--deep-bg: #f4f6f9;
+			--card-bg: rgba(0, 0, 0, 0.03);
+			--text-light: #212529;
+			--gofundme-green: #018746;
+			--navbar-bg: rgba(255, 255, 255, 0.95);
+			--footer-bg: #e9ecef;
+			--modal-bg: #ffffff;
+			--modal-text: #212529;
+		}
+
+		/* Prevent mobile browsers (Samsung Internet Desktop view) auto-inflating small text */
+		html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+		html, body {
+			width: 100% !important;
+			max-width: 100% !important;
+			overflow-x: hidden !important;
+			position: relative;
+			scroll-behavior: smooth;
+		}
+
+		body {
+			font-family: 'Poppins', 'Padauk', sans-serif;
+			background-color: var(--deep-bg);
+			color: var(--text-light);
+			transition: background-color 0.3s ease, color 0.3s ease;
+		}
+
+		h1, h2, h3, h4, .brand-title {
+			font-family: 'Cinzel', 'Padauk', serif;
+		}
+
+		.text-muted {
+			color: rgba(100, 100, 100, 0.85) !important;
+		}
+		[data-theme="dark"] .text-muted {
+			color: rgba(255, 255, 255, 0.75) !important;
+		}
+
+		.animated-bg {
+			background: linear-gradient(-45deg, #0d0f12, #2a082e, #0a1f28, #1a0808);
+			background-size: 400% 400%;
+			animation: gradientBG 15s ease infinite;
+		}
+		[data-theme="light"].animated-bg {
+			background: linear-gradient(-45deg, #f4f6f9, #e2d1f0, #d1f0ea, #f9e2e2);
+			background-size: 400% 400%;
+			animation: gradientBG 15s ease infinite;
+		}
+
+		@keyframes gradientBG {
+			0% { background-position: 0% 50%; }
+			50% { background-position: 100% 50%; }
+			100% { background-position: 0% 50%; }
+		}
+
+		.string-overlay {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: repeating-linear-gradient(90deg, rgba(255, 215, 0, 0.03) 0px, rgba(255, 215, 0, 0.03) 1px, transparent 1px, transparent 80px);
+			pointer-events: none;
+		}
+
+		/* Header & Navigation Layout */
+		.navbar {
+			background: var(--navbar-bg) !important;
+			backdrop-filter: blur(10px);
+			border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+			z-index: 1030;
+			width: 100%;
+			padding-top: 0.5rem;
+			padding-bottom: 0.5rem;
+		}
+
+		.navbar-brand img {
+			height: 52px;
+			filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.5));
+			transition: transform 0.3s;
+		}
+
+		.header-animated-brand {
+			font-family: 'Cinzel', 'Padauk', serif;
+			font-size: 0.95rem;
+			font-weight: 900;
+			letter-spacing: 0.5px;
+			background: linear-gradient(90deg, var(--primary-gold), var(--text-light), var(--primary-gold), #FFA500);
+			background-size: 200% auto;
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+			animation: shineText 3.5s linear infinite;
+			text-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+			white-space: nowrap;
+		}
+
+		/* Menu Toggle Icon Fix */
+		.navbar-toggler {
+			border: 1px solid var(--primary-gold) !important;
+			padding: 3px 7px;
+		}
+		[data-theme="dark"] .navbar-toggler-icon {
+			filter: invert(1) brightness(2);
+		}
+		[data-theme="light"] .navbar-toggler-icon {
+			filter: none;
+		}
+
+		/* Mobile 2-Row Header Responsive Layout */
+		@media (max-width: 991.98px) {
+			.nav-header-grid {
+				display: flex;
+				flex-direction: column;
+				width: 100%;
+				gap: 6px;
+			}
+			.mobile-top-row {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				width: 100%;
+			}
+			.mobile-bottom-row {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				width: 100%;
+			}
+			.navbar-brand {
+				margin-right: 0 !important;
+			}
+			.navbar-brand img {
+				height: 48px;
+			}
+			.header-animated-brand {
+				font-size: 0.78rem;
+			}
+		}
+
+		@media (min-width: 992px) {
+			.nav-header-grid {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				width: 100%;
+			}
+			.mobile-top-row, .mobile-bottom-row {
+				display: contents;
+			}
+			.external-controls-container {
+				display: none !important;
+			}
+		}
+
+		@keyframes shineText {
+			to {
+				background-position: 200% center;
+			}
+		}
+
+		.nav-link {
+			color: var(--text-light) !important;
+			font-weight: 500;
+			margin: 0 6px;
+			transition: all 0.3s;
+		}
+
+		.nav-link:hover, .nav-link-highlight {
+			color: var(--primary-gold) !important;
+			text-shadow: 0 0 10px rgba(255, 215, 0, 0.6);
+		}
+
+		.lang-btn, .theme-btn {
+			border: 1px solid var(--primary-gold);
+			color: var(--primary-gold);
+			border-radius: 20px;
+			padding: 2px 7px;
+			font-size: 0.72rem;
+			background: transparent;
+			transition: all 0.3s;
+		}
+
+		.lang-btn.active, .lang-btn:hover, .theme-btn:hover {
+			background: var(--primary-gold);
+			color: #000;
+			font-weight: bold;
+		}
+
+		.external-controls-container {
+			display: flex;
+			align-items: center;
+			gap: 4px;
+		}
+
+		/* Hero Section */
+		.hero-section {
+			position: relative;
+			padding: 30px 15px 20px 15px !important;
+			min-height: unset !important;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			text-align: center;
+			background: radial-gradient(circle, rgba(74,14,78,0.2) 0%, var(--deep-bg) 80%);
+			width: 100%;
+			overflow: hidden;
+		}
+
+		.hero-title {
+			font-size: clamp(1.4rem, 3.5vw, 2.5rem) !important;
+			font-weight: 800;
+			background: linear-gradient(45deg, var(--primary-gold), #FF6B6B, #4ECDC4);
+			background-size: 200% 100%;
+			line-height: 1.7;
+			padding: 0.08em 0;
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+			text-shadow: 0 4px 10px rgba(0,0,0,0.2);
+			margin-bottom: 8px !important;
+		}
+
+		/* Glassmorphic Art Cards */
+		.art-card {
+			background: var(--card-bg);
+			border: 1px solid rgba(255, 215, 0, 0.2);
+			backdrop-filter: blur(12px);
+			border-radius: 16px;
+			padding: 20px;
+			margin-bottom: 20px;
+			transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+			box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+			width: 100%;
+			overflow: hidden;
+		}
+
+		.art-card:hover {
+			transform: translateY(-4px);
+			border-color: var(--primary-gold);
+			box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+		}
+
+		.badge-gold {
+			background: linear-gradient(45deg, #FFD700, #FFA500);
+			color: #000;
+			font-weight: bold;
+			padding: 4px 12px;
+			border-radius: 20px;
+			display: inline-block;
+			font-size: 0.8rem;
+		}
+
+		.btn-glow {
+			background: linear-gradient(45deg, var(--crimson-red), var(--royal-purple));
+			color: #fff;
+			border: 1px solid var(--primary-gold);
+			padding: 8px 20px;
+			border-radius: 30px;
+			font-weight: 600;
+			font-size: 0.9rem;
+			box-shadow: 0 0 12px rgba(210, 20, 58, 0.4);
+			transition: all 0.3s;
+			text-decoration: none;
+			display: inline-block;
+			cursor: pointer;
+		}
+
+		.btn-glow:hover {
+			color: #fff;
+			box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+			transform: scale(1.03);
+		}
+
+		.gallery-img {
+			border-radius: 10px;
+			border: 2px solid rgba(255, 215, 0, 0.3);
+			transition: all 0.4s;
+			width: 100%;
+			max-height: 220px;
+			object-fit: cover;
+			cursor: pointer;
+		}
+
+		.gallery-img:hover {
+			transform: scale(1.03);
+			border-color: var(--primary-gold);
+		}
+
+		.news-card-img {
+			border-radius: 10px;
+			border: 1px solid rgba(255, 215, 0, 0.3);
+			width: 100%;
+			max-height: 200px;
+			object-fit: cover;
+			transition: all 0.3s;
+			cursor: pointer;
+		}
+
+		#modalBody img,
+		#about-cms-body img {
+			max-width: 100% !important;
+			height: auto !important;
+			border-radius: 10px;
+			border: 1px solid rgba(255, 215, 0, 0.3);
+			margin: 12px 0;
+			display: block;
+			box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+		}
+
+		/* News article view (CMS post modal) — v8 style: serif gold headings, soft gold accents */
+		#cmsNewsModal .modal-content {
+			border-radius: 18px;
+			overflow: hidden;
+		}
+		#cmsNewsModal #modalTitle {
+			font-family: 'Cinzel', 'Padauk', serif;
+			font-weight: 700;
+			letter-spacing: .02em;
+			line-height: 1.35;
+		}
+		#cmsNewsModal #modalImage {
+			box-shadow: 0 12px 32px rgba(0, 0, 0, .55);
+		}
+		#cms-news-container h3 {
+			font-family: 'Cinzel', 'Padauk', serif;
+			font-weight: 700;
+		}
+		#modalBody {
+			line-height: 1.8;
+		}
+		#modalBody > h1:first-child {
+			display: none;
+		}
+		#modalBody h1,
+		#modalBody h2,
+		#modalBody h3 {
+			font-family: 'Cinzel', 'Padauk', serif;
+			font-weight: 700;
+			color: var(--primary-gold);
+			line-height: 1.4;
+			margin: 1.4em 0 .6em;
+		}
+		#modalBody h1 { font-size: 1.6rem; }
+		#modalBody h2 { font-size: 1.35rem; }
+		#modalBody h3 { font-size: 1.2rem; }
+		#modalBody h2::after,
+		#modalBody h3::after {
+			content: "";
+			display: block;
+			width: 44px;
+			height: 3px;
+			border-radius: 2px;
+			background: linear-gradient(90deg, var(--primary-gold), transparent);
+			margin-top: 8px;
+		}
+		#modalBody blockquote {
+			font-family: 'Cinzel', 'Padauk', serif;
+			font-style: italic;
+			font-size: 1.15rem;
+			line-height: 1.6;
+			text-align: center;
+			color: #f6ead0;
+			border: none;
+			border-top: 1px solid rgba(255, 215, 0, .25);
+			border-bottom: 1px solid rgba(255, 215, 0, .25);
+			padding: 14px 10px;
+			margin: 22px 0;
+		}
+		#modalBody blockquote p { margin: 0; }
+		#modalBody ul li::marker { color: var(--primary-gold); }
+		#modalBody a { color: #8ec9ff; }
+		#modalBody strong { color: #f6ead0; }
+		#modalBody hr {
+			border: none;
+			border-top: 1px solid rgba(255, 215, 0, .25);
+			margin: 22px 0;
+			opacity: 1;
+		}
+
+		/* About teaser + raised story button */
+		#about-cms-body.about-teaser {
+			max-height: 132px;
+			overflow: hidden;
+			-webkit-mask-image: linear-gradient(180deg, #000 55%, transparent 98%);
+			mask-image: linear-gradient(180deg, #000 55%, transparent 98%);
+		}
+		#about-cms-body.about-teaser.expanded {
+			max-height: none;
+			-webkit-mask-image: none;
+			mask-image: none;
+		}
+		.btn-story {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			margin-top: 16px;
+			padding: 13px 26px;
+			border: none;
+			border-radius: 999px;
+			font-weight: 700;
+			font-size: .95rem;
+			color: #1a1405;
+			background: linear-gradient(135deg, #f2d98e, #d9a93f);
+			box-shadow: 0 5px 0 #a67c1a, 0 12px 26px rgba(217, 169, 63, .35);
+			cursor: pointer;
+			transition: transform .12s ease, box-shadow .12s ease;
+		}
+		.btn-story:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 7px 0 #a67c1a, 0 16px 30px rgba(217, 169, 63, .4);
+		}
+		.btn-story:active {
+			transform: translateY(3px);
+			box-shadow: 0 2px 0 #a67c1a, 0 6px 14px rgba(217, 169, 63, .3);
+		}
+		.btn-story .fa-chevron-down { transition: transform .25s ease; }
+		.btn-story.expanded .fa-chevron-down { transform: rotate(180deg); }
+
+		.stat-box {
+			background: var(--card-bg);
+			border: 1px solid rgba(255, 215, 0, 0.3);
+			border-radius: 12px;
+			padding: 10px 5px !important;
+			text-align: center;
+			overflow: hidden;
+		}
+		.stat-number {
+			font-size: clamp(1.1rem, 2.5vw, 1.5rem) !important;
+			font-weight: bold;
+			color: var(--primary-gold);
+			white-space: nowrap;
+		}
+
+		.golden-divider {
+			height: 2px;
+			background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+			margin: 20px 0;
+		}
+
+		.support-card-link {
+			text-decoration: none !important;
+			color: inherit !important;
+			display: block;
+			cursor: pointer;
+		}
+
+		.support-card-link .art-card {
+			border: 2px solid var(--gofundme-green);
+			background: var(--card-bg);
+			transition: all 0.3s ease;
+		}
+
+		.support-card-link:hover .art-card {
+			border-color: var(--primary-gold);
+			box-shadow: 0 0 25px rgba(2, 169, 92, 0.4);
+			transform: translateY(-4px);
+		}
+
+		/* Date Input Calendar Icon Visibility Fix */
+		[data-theme="dark"] input[type="date"] {
+			color-scheme: dark;
+		}
+		[data-theme="light"] input[type="date"] {
+			color-scheme: light;
+		}
+		input[type="date"]::-webkit-calendar-picker-indicator {
+			cursor: pointer;
+			filter: invert(0.8) sepia(1) saturate(5) hue-rotate(5deg);
+		}
+
+		/* Action Buttons for Booking Modal */
+		.booking-action-btn {
+			border-radius: 25px;
+			font-size: 0.82rem;
+			font-weight: 600;
+			padding: 8px 14px;
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			transition: all 0.25s ease;
+			text-decoration: none;
+			border: none;
+			cursor: pointer;
+		}
+		.booking-action-btn:hover {
+			transform: translateY(-2px);
+			box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+		}
+		.btn-send-whatsapp { background-color: #25D366; color: #ffffff; }
+		.btn-send-line { background-color: #00B900; color: #ffffff; }
+		.btn-send-email { background-color: #D2143A; color: #ffffff; }
+
+		/* LIGHT THEME SPECIFIC COLOR ADJUSTMENTS FOR TEXT & BUTTONS */
+		[data-theme="light"] .text-warning,
+		[data-theme="light"] .text-gold {
+			color: #8B6508 !important;
+		}
+
+		[data-theme="light"] .btn-outline-warning {
+			color: #8B6508 !important;
+			border-color: #8B6508 !important;
+		}
+
+		[data-theme="light"] .btn-outline-warning:hover {
+			background-color: #8B6508 !important;
+			color: #ffffff !important;
+		}
+
+		[data-theme="light"] .progress-bar.bg-warning {
+			background-color: #B8860B !important;
+		}
+
+		.share-bar-container {
+			border: 1px solid #1a73e8;
+			border-radius: 16px;
+			padding: 16px 12px;
+			background: var(--card-bg);
+			backdrop-filter: blur(8px);
+			text-align: center;
+			margin: 25px 0;
+			box-shadow: 0 0 15px rgba(26, 115, 232, 0.2);
+			width: 100%;
+			overflow: hidden;
+		}
+
+		.share-bar-title {
+			color: #38bdf8;
+			font-size: 0.82rem;
+			font-weight: 700;
+			letter-spacing: 1px;
+			text-transform: uppercase;
+			margin-bottom: 14px;
+		}
+
+		.share-icons-flex {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 8px;
+			flex-wrap: wrap;
+		}
+
+		.share-btn-circle {
+			width: 40px;
+			height: 40px;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			color: #ffffff;
+			font-size: 1.1rem;
+			text-decoration: none !important;
+			transition: transform 0.25s ease, filter 0.25s ease;
+			box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+			flex-shrink: 0;
+		}
+
+		.share-btn-circle:hover {
+			transform: scale(1.12);
+			filter: brightness(1.15);
+			color: #ffffff;
+		}
+
+		.bg-line { background: #00B900; }
+		.bg-whatsapp { background: #25D366; }
+		.bg-viber { background: #7360F2; }
+		.bg-facebook { background: #1877F2; }
+		.bg-x-twitter { background: #000000; border: 1px solid rgba(255,255,255,0.3); }
+		.bg-instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%); }
+		.bg-telegram { background: #24A1DE; }
+
+		/* Custom Floating Logo Badge Scroll to Top Button */
+		#scrollToTopBtn {
+			position: fixed;
+			bottom: 25px;
+			right: 20px;
+			z-index: 900;
+			width: 65px;
+			height: 65px;
+			background: transparent;
+			border: none;
+			border-radius: 50%;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			cursor: pointer;
+			box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4);
+			opacity: 0;
+			visibility: hidden;
+			transform: translateY(20px) scale(0.8);
+			transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+			padding: 0;
+		}
+
+		#scrollToTopBtn img {
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+			filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
+			transition: transform 0.3s ease;
+		}
+
+		#scrollToTopBtn.show {
+			opacity: 1;
+			visibility: visible;
+			transform: translateY(0) scale(1);
+			animation: floatBounce 2s ease-in-out infinite;
+		}
+
+		@keyframes floatBounce {
+			0%, 100% { transform: translateY(0); }
+			50% { transform: translateY(-6px); }
+		}
+
+		#scrollToTopBtn:hover img {
+			transform: scale(1.12);
+			filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.9));
+		}
+
+		footer {
+			background: var(--footer-bg);
+			border-top: 1px solid rgba(255, 215, 0, 0.1);
+			padding: 20px 0;
+			width: 100%;
+		}		/* Visit & Learn card (Schedule section) */
+		.visit-card, .pq-card { color: inherit; text-decoration: none; }
+		.visit-card:hover, .pq-card:hover { color: inherit; text-decoration: none; }
+		.visit-card .art-card, .pq-card .art-card { transition: border-color .2s, transform .2s; }
+		.visit-card:hover .art-card, .pq-card:hover .art-card { border-color: rgba(255, 215, 0, 0.7); transform: translateY(-2px); }
+		.visit-card-img { width: 100%; height: 170px; object-fit: cover; object-position: 50% 30%; display: block; }
+		.pq-card-img { object-position: 50% 45%; }
+		.live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ff3b30; vertical-align: middle; animation: livePulse 1.6s infinite; }
+		@keyframes livePulse { 0% { box-shadow: 0 0 0 0 rgba(255, 59, 48, .7); } 70% { box-shadow: 0 0 0 7px rgba(255, 59, 48, 0); } 100% { box-shadow: 0 0 0 0 rgba(255, 59, 48, 0); } }
+		@media (prefers-reduced-motion: reduce) { .live-dot { animation: none; } }
+
+		</style>
+	<style>
+		.asean-wrap{max-width:880px;margin:0 auto}
+		@media(min-width:820px){.asean-wrap{max-width:880px}}
+		.asean-topbar{position:sticky;top:0;z-index:50;background:var(--navbar-bg);border-bottom:1px solid rgba(255,215,0,.25);backdrop-filter:blur(6px)}
+		.asean-topbar .brand{font-family:'Cinzel','Padauk',serif;font-weight:900;letter-spacing:.06em;color:var(--primary-gold);text-decoration:none;font-size:1.05rem}
+		.hero-poster{max-width:460px;width:100%;border:2px solid rgba(255,215,0,.55);border-radius:12px;box-shadow:0 10px 34px rgba(0,0,0,.5)}
+		.hero-kicker{letter-spacing:.14em;font-size:.78rem}
+		.detail-row{display:flex;gap:.6rem;padding:.45rem 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+		.detail-row:last-child{border-bottom:0}
+		.detail-row .dl{flex:0 0 118px;font-weight:700;color:var(--primary-gold)}
+		.spot-card{border:2px solid rgba(255,215,0,.75)!important;box-shadow:0 0 0 1px rgba(255,215,0,.25),0 12px 34px rgba(0,0,0,.45)}
+		.talk-title{font-size:1.12rem}
+		.talk-gloss{color:var(--primary-gold);font-size:.95rem;margin-top:.15rem}
+		.talk-gloss:empty{display:none}
+		.bio-img{width:100%;height:230px;object-fit:cover;object-position:50% 20%;display:block}
+		.panel-head{margin:1.6rem 0 .6rem}
+		.panel-sub:empty{display:none}
+		.sched-list{border:1px solid rgba(255,255,255,.12);border-radius:10px;overflow:hidden}
+		.sched-row{display:flex;gap:.7rem;padding:.6rem .8rem;border-bottom:1px solid rgba(255,255,255,.09);background:var(--card-bg)}
+		.sched-row:last-child{border-bottom:0}
+		.sched-time{flex:0 0 108px;font-weight:700;font-size:.85rem;color:var(--primary-gold);padding-top:.1rem}
+		.sched-body{flex:1;min-width:0}
+		.sched-title{font-style:italic;opacity:.92}
+		.sched-break{background:transparent}
+		.sched-highlight{background:rgba(255,215,0,.13)!important;border-left:4px solid var(--primary-gold)}
+		.spot-pill{display:inline-block;background:var(--primary-gold);color:#1a1200;font-size:.72rem;font-weight:700;border-radius:999px;padding:.1rem .55rem;margin-left:.35rem;vertical-align:middle}
+		@media(max-width:576px){.sched-time{flex-basis:92px;font-size:.78rem}.detail-row .dl{flex-basis:96px}.bio-img{height:200px}}
+	</style>
+</head>
+<body class="animated-bg" data-theme="dark">
+	<div class="asean-topbar">
+		<div class="container asean-wrap d-flex justify-content-between align-items-center py-2">
+			<a class="brand" href="index.html">HTWE OO MYANMAR</a>
+			<div class="d-flex align-items-center gap-1">
+				<button class="lang-btn active" id="btn-en" onclick="switchLanguage('en')">EN</button>
+				<button class="lang-btn" id="btn-mm" onclick="switchLanguage('mm')">MM</button>
+				<button class="theme-btn ms-1" id="theme-toggle" onclick="toggleTheme()" title="Toggle Theme"><i class="fa-solid fa-moon"></i></button>
+			</div>
+		</div>
+	</div>
+	<div class="container asean-wrap my-4">
+		<section class="text-center mb-4">
+			<div class="mb-3"><img src="images/asean-conference-poster.jpg" alt="ASEAN Puppetry Association 20th Anniversary Conference poster" class="hero-poster"></div>
+			<span class="badge-gold hero-kicker"><span data-i18n="hero_kicker">ASEAN PUPPETRY ASSOCIATION &bull; 20TH ANNIVERSARY</span></span>
+			<h1 class="text-warning fw-bold mt-2" data-i18n="hero_title">ASEAN Puppetry Association 20th Anniversary Conference</h1>
+			<p class="lead text-gold mb-2" data-i18n="hero_theme">Community, Heritage &amp; Innovation</p>
+			<p class="opacity-75 mx-auto" style="max-width:640px" data-i18n="hero_intro">Myanmar&rsquo;s Yoke Th&eacute; comes to Singapore. Art Director Khin Maung Htwe presents at the ASEAN Puppetry Association&rsquo;s 20th Anniversary Conference &mdash; sharing two decades of keeping the strings alive.</p>
+			<p class="mb-1 fw-bold"><i class="fa-solid fa-calendar-day text-warning me-2"></i><span data-i18n="hero_date">Saturday, 12 December 2026 &bull; 9:00 AM &ndash; 6:00 PM</span></p>
+			<p class="mb-0"><i class="fa-solid fa-location-dot text-warning me-2"></i><span data-i18n="hero_venue">Singapore Chinese Cultural Centre, Recital Studio, Level 6</span></p>
+		</section>
+		<div class="golden-divider"></div>
+		<section class="my-4">
+			<div class="art-card">
+				<h2 class="text-warning h4 fw-bold mb-3"><i class="fa-solid fa-circle-info me-2"></i><span data-i18n="details_title">Conference Details</span></h2>
+				<div class="detail-row"><div class="dl" data-i18n="dl_date">Date</div><div>Saturday, 12 December 2026</div></div>
+				<div class="detail-row"><div class="dl" data-i18n="dl_time">Time</div><div>9:00 AM &ndash; 6:00 PM</div></div>
+				<div class="detail-row"><div class="dl" data-i18n="dl_venue">Venue</div><div>Singapore Chinese Cultural Centre, Recital Studio, Level 6</div></div>
+				<div class="detail-row"><div class="dl" data-i18n="dl_presented">Presented by</div><div data-i18n="dv_presented">Singapore Chinese Cultural Centre (SCCC)</div></div>
+				<div class="detail-row"><div class="dl" data-i18n="dl_supported">Supported by</div><div data-i18n="dv_supported">Ministry of Culture, Community and Youth (MCCY)</div></div>
+				<div class="detail-row"><div class="dl" data-i18n="dl_president">APA President</div><div data-i18n="dv_president">Dr Chua Soo Pong</div></div>
+			</div>
+		</section>
+		<section class="my-4">
+			<div class="art-card spot-card">
+				<h2 class="text-warning h4 fw-bold mb-1"><i class="fa-solid fa-microphone-lines me-2"></i><span data-i18n="spot_title">Spotlight &mdash; U Khin Maung Htwe in Singapore</span></h2>
+				<p class="text-muted small mb-3"><span data-i18n="spot_session">Panel Two: Innovation of the Art Form</span> &bull; <span data-i18n="spot_time">Saturday 12 December 2026, 1:25&ndash;1:50 PM</span></p>
+				<p class="mb-1 small fw-bold text-warning"><span data-i18n="spot_talk_label">His talk</span></p>
+				<p class="talk-title fw-bold mb-0" data-i18n="talk_title">Yoke th&eacute;, String Puppetry in Myanmar: Past and Present</p>
+				<div class="talk-gloss" data-i18n="talk_gloss"></div>
+				<p class="small text-muted mt-2 mb-3" data-i18n="spot_mod">Moderator: Frankie Yeo, Mascots and Puppets Specialists</p>
+				<p class="mb-1 small fw-bold text-warning"><span data-i18n="paper_label">His paper</span></p>
+				<p class="fw-bold mb-3" data-i18n="paper_title">Keeping the Strings Alive: Two Decades of Practical Lessons, Adaptation, and Global Outreach with HTWE OO MYANMAR Traditional Puppet Theatre</p>
+				<p class="mb-1 small fw-bold text-warning"><span data-i18n="abstract_label">Abstract</span></p>
+				<p class="small opacity-75" data-i18n="abs_p1">Myanmar traditional string puppetry (Yoke Th&eacute;) is one of the most sophisticated performance arts in Southeast Asia, historically serving as royal entertainment, an educational medium, and a channel for news and moral instruction. However, over the past century, political transitions, economic shifts, changing entertainment landscapes, and the rise of digital media have brought this ancient art form to the brink of extinction.</p>
+				<p class="small opacity-75" data-i18n="abs_p2">This paper traces the twenty-year journey (2006&ndash;2026) of HTWE OO MYANMAR Traditional Puppet Theatre, an independent, family-based troupe founded by a former merchant marine officer who transitioned into cultural preservation. Grounded in first-hand experience, the study outlines the structural challenges facing traditional puppet artists, presents a practical four-pillar survival framework, details an extensive record of international performance mobility across Asia, Europe, and North America, and provides practical recommendations for sustaining traditional arts in developing nations without relying permanently on state or foreign patronage.</p>
+				<p class="small mb-0"><strong><span data-i18n="kw_label">Keywords</span>:</strong> <span data-i18n="kw_list">Yoke Th&eacute;, Myanmar Puppetry, Intangible Cultural Heritage, Cultural Diplomacy, Performing Arts Management, Artistic Sustainability.</span></p>
+			</div>
+		</section>
+		<section class="my-4">
+			<h2 class="text-warning h4 fw-bold text-center mb-3"><i class="fa-solid fa-users me-2"></i><span data-i18n="bios_title">About the Presenters</span></h2>
+			<div class="row g-3">
+				<div class="col-md-6">
+					<div class="art-card h-100 overflow-hidden p-0">
+						<img src="images/asean-u-khin-maung-htwe.jpg" alt="U Khin Maung Htwe with a marionette" class="bio-img">
+						<div class="p-3">
+							<h3 class="text-gold h5 mb-1" data-i18n="bio_uhtwe_name">U Khin Maung Htwe</h3>
+							<p class="small text-warning mb-2" data-i18n="bio_uhtwe_role">Art Director &amp; Founder, HTWE OO MYANMAR Traditional Puppet Theatre</p>
+							<p class="small opacity-75" data-i18n="bio_uhtwe_p1">Founder and Director of HTWE OO MYANMAR Traditional Puppet Theatre, established in 2006, U Khin Maung Htwe is a dedicated advocate for the preservation and promotion of Myanmar&rsquo;s traditional string puppetry. With an educational background in Mechanical Engineering from the Rangoon Institute of Technology and professional experience in maritime services and tourism, he transformed his lifelong passion for theatre into a career devoted to safeguarding Myanmar&rsquo;s rich puppetry heritage.</p>
+							<p class="small opacity-75" data-i18n="bio_uhtwe_p2">Drawing on his studies of traditional cultural performances and puppet theatre in Bagan, Mandalay and Yangon, he leads HTWE OO MYANMAR as a family-run theatre company. Since its establishment, he has focused on sustaining the artistry, techniques and cultural significance of Myanmar&rsquo;s traditional marionette performances, contributing to the continued appreciation of this distinctive performing art.</p>
+							<p class="small opacity-75 mb-0" data-i18n="bio_uhtwe_p3">His artistic contributions have received international recognition, including the Prix Michael Meschke (Sweden, 2020), the Gold Prize for Individual Performance and Silver Prize for Troupe Performance at the 4th International Marionette Festival in Hanoi (2015), and the Best Animation Award at the Harmony World Puppet Festival (2014). These achievements reflect his dedication to artistic excellence and the preservation of Myanmar&rsquo;s traditional puppetry for future generations.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="art-card h-100 overflow-hidden p-0">
+						<img src="images/asean-tin-tin-oo.jpg" alt="U Khin Maung Htwe and Tin Tin Oo with their marionettes" class="bio-img">
+						<div class="p-3">
+							<h3 class="text-gold h5 mb-1" data-i18n="bio_tto_name">Tin Tin Oo</h3>
+							<p class="small text-warning mb-2" data-i18n="bio_tto_role">Manager &amp; Principal Puppeteer, HTWE OO MYANMAR Traditional Puppet Theatre</p>
+							<p class="small opacity-75" data-i18n="bio_tto_p1">Tin Tin Oo is a Myanmar traditional puppetry practitioner and the Manager and principal puppeteer of HTWE OO MYANMAR Traditional Puppet Theatre, which she co-founded with her husband in 2006.</p>
+							<p class="small opacity-75" data-i18n="bio_tto_p2">In the early years of the company, she was primarily responsible for backstage operations, management and performance preparations. As the troupe expanded and its performance commitments increased, she stepped forward to become a puppeteer herself, helping to address the shortage of performers. Through years of dedication and practical experience, she has developed into one of the troupe&rsquo;s main puppeteers. Since then, Tin Tin Oo has actively participated in performances and represented Myanmar traditional puppetry at international festivals. Her work reflects her commitment to preserving, promoting and sharing Myanmar&rsquo;s traditional puppet theatre with audiences around the world.</p>
+							<p class="small opacity-75 mb-0" data-i18n="bio_tto_p3">Her achievements include the Silver Prize in the Best Animation category at the Harmony World Puppet Carnival 2014 in Bangkok, Thailand, and the Audience Jury Award in 2026 at the XVII Edition of the International Prize &ldquo;Il Teatro Nudo&rdquo; di Teresa Pomodoro, organised by Spazio Teatro No&rsquo;hma in Milan, Italy. She also participated in the 4th International Marionette Festival in Hanoi, Vietnam, in 2015. With nearly two decades of experience in managing and performing traditional puppetry, Tin Tin Oo continues to contribute to the development and international visibility of Myanmar&rsquo;s rich puppet heritage.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="my-4">
+			<h2 class="text-warning h4 fw-bold text-center mb-3"><i class="fa-solid fa-list-ul me-2"></i><span data-i18n="sched_title">Full-Day Schedule &mdash; Saturday 12 December 2026</span></h2>
+
+			<div class="sched-list">
+				<div class="sched-row"><div class="sched-time">8:45&ndash;9:15 AM</div><div class="sched-body"><strong data-i18n="opening_label">Registration &amp; Opening Ceremony</strong><div class="small opacity-75" data-i18n="opening_desc">Welcome Speech from Dr Chua Soo Pong, President, ASEAN Puppetry Association (APA); presenting souvenir to conference delegates.</div></div></div>
+			</div>
+			<div class="panel-head"><h3 class="h5 text-warning fw-bold mb-0" data-i18n="panel1_name">Panel One: Community Engagement</h3><div class="panel-sub text-muted small" data-i18n="panel1_sub"></div></div>
+			<div class="sched-list">
+				<div class="sched-row"><div class="sched-time">9:30&ndash;9:55 AM</div><div class="sched-body"><strong>Thuy Nguyen, Vietnam National Theatre Puppetry Theatre</strong><div class="sched-title">Vietnam Puppetry Theatre: Bringing Puppetry Theatre to the People: Reaching the mass by Festival</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Dr Yao Xue, South Seas Society</div></div></div>
+				<div class="sched-row"><div class="sched-time">9:55&ndash;10:20 AM</div><div class="sched-body"><strong>Sopheavuth Vann, Wat Bo Sbek Thom (Large Puppet) Troupe</strong><div class="sched-title">Shadow Puppetry of Cambodia as Living Tradition: Sbek Thom and the Reamker</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Meenakshy Bhaskar, Bhaskar&rsquo;s Arts Academy</div></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">10:20&ndash;10:35 AM</div><div class="sched-body text-center text-muted"><span data-i18n="break_tea">Tea Break</span></div></div>
+				<div class="sched-row"><div class="sched-time">10:35&ndash;11:00 AM</div><div class="sched-body"><strong>Dr Zefri Ariff, Universiti Brunei Darussalam</strong><div class="sched-title">Bringing Brunei Folktales to Life: Puppetry, Storytelling and Mini Theatre in Cerita Bayangan and Rumah Pusaka</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Azhar Noor, Opera Academy</div></div></div>
+				<div class="sched-row"><div class="sched-time">11:00&ndash;11:25 AM</div><div class="sched-body"><strong>Asst Prof Dr Wankwan Polachan, Mahidol University International College</strong><div class="sched-title">Breathing Wood and Dancing Shadows: Dual Survival Models of Contemporary Thai Puppeteers</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Prof Ma Amihan Bonifacio-Ramolete, University of the Philippines Diliman</div></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">11:25&ndash;11:45 AM</div><div class="sched-body text-center text-muted"><span data-i18n="qa_label">Q &amp; A</span></div></div>
+				<div class="sched-row"><div class="sched-time">11:45 AM&ndash;12:15 PM</div><div class="sched-body"><span data-i18n="break_film">Film Screening: 2 short documentaries by Grace Leong, UNIMA Singapore</span></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">12:15&ndash;1:00 PM</div><div class="sched-body text-center text-muted"><span data-i18n="break_lunch">Lunch Break</span></div></div>
+			</div>
+			<div class="panel-head"><h3 class="h5 text-warning fw-bold mb-0" data-i18n="panel2_name">Panel Two: Innovation of the Art Form</h3><div class="panel-sub text-muted small" data-i18n="panel2_sub"></div></div>
+			<div class="sched-list">
+				<div class="sched-row"><div class="sched-time">1:00&ndash;1:25 PM</div><div class="sched-body"><strong>Frankie Yeo, Founder, Mascots and Puppets Specialists</strong><div class="sched-title">My Journey of Making Puppets and Creating Puppet Shows</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Asst Prof Wankuan Polachan, Mahidol University</div></div></div>
+				<div class="sched-row sched-highlight"><div class="sched-time">1:25&ndash;1:50 PM</div><div class="sched-body"><strong>U Khin Maung Htwe, Traditional Puppet Theatre</strong> <span class="spot-pill" data-i18n="spot_badge">&starf; Our speaker</span><div class="sched-title">Yoke th&eacute;, String Puppetry in Myanmar: Past and Present</div><div class="talk-gloss" data-i18n="talk_gloss"></div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Frankie Yeo, Mascots and Puppets Specialists</div></div></div>
+				<div class="sched-row"><div class="sched-time">1:50&ndash;2:15 PM</div><div class="sched-body"><strong>Kamrul Hussin, Universiti Teknologi MARA</strong><div class="sched-title">Wayang Kulit Kelantan: The Performance style of Hussin Yusoff of Gelang Mas, Kelantan, Malaysia.</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Dr Wong Chee Meng, South Seas Society</div></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">2:15&ndash;2:30 PM</div><div class="sched-body text-center text-muted"><span data-i18n="qa_label">Q &amp; A</span></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">2:30&ndash;2:45 PM</div><div class="sched-body text-center text-muted"><span data-i18n="break_tea">Tea Break</span></div></div>
+			</div>
+			<div class="panel-head"><h3 class="h5 text-warning fw-bold mb-0" data-i18n="panel3_name">Panel Three: Challenges for Traditional Puppet Theatre</h3><div class="panel-sub text-muted small" data-i18n="panel3_sub"></div></div>
+			<div class="sched-list">
+				<div class="sched-row"><div class="sched-time">2:45&ndash;3:10 PM</div><div class="sched-body"><strong>Santi Dwisaputri, Indonesia National Wayang Centre</strong><div class="sched-title">Wayang Wong and Wayang Kulit: Artistic Borrowing as Strategy of Raising up to Challenges of Modern Day</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Dr Chua Soo Pong, APA</div></div></div>
+				<div class="sched-row"><div class="sched-time">3:10&ndash;3:35 PM</div><div class="sched-body"><strong>Prof Ma Amihan Bonifacio-Ramolete, University of the Philippines Diliman</strong><div class="sched-title">Negotiating Lineage: Innovation and Tradition in Philippine Puppetry</div><div class="small text-muted"><span data-i18n="mod_label">Moderator</span>: Zefri Ariff, Universiti Brunei Darussalam</div></div></div>
+				<div class="sched-row sched-break"><div class="sched-time">3:35&ndash;3:45 PM</div><div class="sched-body text-center text-muted"><span data-i18n="qa_label">Q &amp; A</span></div></div>
+				<div class="sched-row"><div class="sched-time">3:45&ndash;5:00 PM</div><div class="sched-body"><strong data-i18n="exp_title">Experiencing the Diversity of ASEAN: Puppetry of Cambodia, Singapore, and Vietnam</strong><div class="small opacity-75" data-i18n="exp_desc">Audience are invited to experience the handling of puppets from different cultures.</div></div></div>
+				<div class="sched-row"><div class="sched-time">5:00&ndash;5:15 PM</div><div class="sched-body"><span data-i18n="recap_label">Conference Recap by APA President, Dr Chua Soo Pong</span></div></div>
+			</div>
+		</section>
+		<div class="golden-divider"></div>
+		<section class="my-4 text-center">
+			<p class="mb-2"><a href="index.html" class="text-warning fw-bold text-decoration-none"><span data-i18n="foot_home">&larr; Back to Home</span></a></p>
+			<p class="mb-0 small"><a href="https://phuquoc.htweoomyanmar.com/" class="text-warning text-decoration-none"><span data-i18n="foot_pq">Recent highlight: Gold Medal at the International Puppet Festival 2026, Phu Quoc &rarr;</span></a></p>
+		</section>
+	</div>
+	<footer class="text-center text-muted small">
+		<div class="container">
+			<p class="mb-0" data-i18n="foot_copy">Designed &amp; Modernized with Puppetry Art Elegance <br> &copy; 2026 Htwe Oo Myanmar</p>
+		</div>
+	</footer>
+	<script>
+		var translations = {
+  "en": {
+    "nav_home": "Home",
+    "hero_kicker": "ASEAN PUPPETRY ASSOCIATION &bull; 20TH ANNIVERSARY",
+    "hero_title": "ASEAN Puppetry Association 20th Anniversary Conference",
+    "hero_theme": "Community, Heritage &amp; Innovation",
+    "hero_intro": "Myanmar&rsquo;s Yoke Th&eacute; comes to Singapore. Art Director Khin Maung Htwe presents at the ASEAN Puppetry Association&rsquo;s 20th Anniversary Conference &mdash; sharing two decades of keeping the strings alive.",
+    "hero_date": "Saturday, 12 December 2026 &bull; 9:00 AM &ndash; 6:00 PM",
+    "hero_venue": "Singapore Chinese Cultural Centre, Recital Studio, Level 6",
+    "details_title": "Conference Details",
+    "dl_date": "Date",
+    "dl_time": "Time",
+    "dl_venue": "Venue",
+    "dl_presented": "Presented by",
+    "dl_supported": "Supported by",
+    "dl_president": "APA President",
+    "dv_presented": "Singapore Chinese Cultural Centre (SCCC)",
+    "dv_supported": "Ministry of Culture, Community and Youth (MCCY)",
+    "dv_president": "Dr Chua Soo Pong",
+    "spot_title": "Spotlight &mdash; U Khin Maung Htwe in Singapore",
+    "spot_session": "Panel Two: Innovation of the Art Form",
+    "spot_time": "Saturday 12 December 2026, 1:25&ndash;1:50 PM",
+    "spot_talk_label": "His talk",
+    "talk_title": "Yoke th&eacute;, String Puppetry in Myanmar: Past and Present",
+    "talk_gloss": "",
+    "spot_mod": "Moderator: Frankie Yeo, Mascots and Puppets Specialists",
+    "paper_label": "His paper",
+    "paper_title": "Keeping the Strings Alive: Two Decades of Practical Lessons, Adaptation, and Global Outreach with HTWE OO MYANMAR Traditional Puppet Theatre",
+    "abstract_label": "Abstract",
+    "abs_p1": "Myanmar traditional string puppetry (Yoke Th&eacute;) is one of the most sophisticated performance arts in Southeast Asia, historically serving as royal entertainment, an educational medium, and a channel for news and moral instruction. However, over the past century, political transitions, economic shifts, changing entertainment landscapes, and the rise of digital media have brought this ancient art form to the brink of extinction.",
+    "abs_p2": "This paper traces the twenty-year journey (2006&ndash;2026) of HTWE OO MYANMAR Traditional Puppet Theatre, an independent, family-based troupe founded by a former merchant marine officer who transitioned into cultural preservation. Grounded in first-hand experience, the study outlines the structural challenges facing traditional puppet artists, presents a practical four-pillar survival framework, details an extensive record of international performance mobility across Asia, Europe, and North America, and provides practical recommendations for sustaining traditional arts in developing nations without relying permanently on state or foreign patronage.",
+    "kw_label": "Keywords",
+    "kw_list": "Yoke Th&eacute;, Myanmar Puppetry, Intangible Cultural Heritage, Cultural Diplomacy, Performing Arts Management, Artistic Sustainability.",
+    "bios_title": "About the Presenters",
+    "bio_uhtwe_name": "U Khin Maung Htwe",
+    "bio_uhtwe_role": "Art Director &amp; Founder, HTWE OO MYANMAR Traditional Puppet Theatre",
+    "bio_uhtwe_cap": "U Khin Maung Htwe with a marionette",
+    "bio_uhtwe_p1": "Founder and Director of HTWE OO MYANMAR Traditional Puppet Theatre, established in 2006, U Khin Maung Htwe is a dedicated advocate for the preservation and promotion of Myanmar&rsquo;s traditional string puppetry. With an educational background in Mechanical Engineering from the Rangoon Institute of Technology and professional experience in maritime services and tourism, he transformed his lifelong passion for theatre into a career devoted to safeguarding Myanmar&rsquo;s rich puppetry heritage.",
+    "bio_uhtwe_p2": "Drawing on his studies of traditional cultural performances and puppet theatre in Bagan, Mandalay and Yangon, he leads HTWE OO MYANMAR as a family-run theatre company. Since its establishment, he has focused on sustaining the artistry, techniques and cultural significance of Myanmar&rsquo;s traditional marionette performances, contributing to the continued appreciation of this distinctive performing art.",
+    "bio_uhtwe_p3": "His artistic contributions have received international recognition, including the Prix Michael Meschke (Sweden, 2020), the Gold Prize for Individual Performance and Silver Prize for Troupe Performance at the 4th International Marionette Festival in Hanoi (2015), and the Best Animation Award at the Harmony World Puppet Festival (2014). These achievements reflect his dedication to artistic excellence and the preservation of Myanmar&rsquo;s traditional puppetry for future generations.",
+    "bio_tto_name": "Tin Tin Oo",
+    "bio_tto_role": "Manager &amp; Principal Puppeteer, HTWE OO MYANMAR Traditional Puppet Theatre",
+    "bio_tto_cap": "U Khin Maung Htwe and Tin Tin Oo with their marionettes",
+    "bio_tto_p1": "Tin Tin Oo is a Myanmar traditional puppetry practitioner and the Manager and principal puppeteer of HTWE OO MYANMAR Traditional Puppet Theatre, which she co-founded with her husband in 2006.",
+    "bio_tto_p2": "In the early years of the company, she was primarily responsible for backstage operations, management and performance preparations. As the troupe expanded and its performance commitments increased, she stepped forward to become a puppeteer herself, helping to address the shortage of performers. Through years of dedication and practical experience, she has developed into one of the troupe&rsquo;s main puppeteers. Since then, Tin Tin Oo has actively participated in performances and represented Myanmar traditional puppetry at international festivals. Her work reflects her commitment to preserving, promoting and sharing Myanmar&rsquo;s traditional puppet theatre with audiences around the world.",
+    "bio_tto_p3": "Her achievements include the Silver Prize in the Best Animation category at the Harmony World Puppet Carnival 2014 in Bangkok, Thailand, and the Audience Jury Award in 2026 at the XVII Edition of the International Prize &ldquo;Il Teatro Nudo&rdquo; di Teresa Pomodoro, organised by Spazio Teatro No&rsquo;hma in Milan, Italy. She also participated in the 4th International Marionette Festival in Hanoi, Vietnam, in 2015. With nearly two decades of experience in managing and performing traditional puppetry, Tin Tin Oo continues to contribute to the development and international visibility of Myanmar&rsquo;s rich puppet heritage.",
+    "sched_title": "Full-Day Schedule &mdash; Saturday 12 December 2026",
+    "panel1_name": "Panel One: Community Engagement",
+    "panel1_sub": "",
+    "panel2_name": "Panel Two: Innovation of the Art Form",
+    "panel2_sub": "",
+    "panel3_name": "Panel Three: Challenges for Traditional Puppet Theatre",
+    "panel3_sub": "",
+    "mod_label": "Moderator",
+    "opening_label": "Registration &amp; Opening Ceremony",
+    "opening_desc": "Welcome Speech from Dr Chua Soo Pong, President, ASEAN Puppetry Association (APA); presenting souvenir to conference delegates.",
+    "break_tea": "Tea Break",
+    "break_lunch": "Lunch Break",
+    "break_film": "Film Screening: 2 short documentaries by Grace Leong, UNIMA Singapore",
+    "qa_label": "Q &amp; A",
+    "exp_title": "Experiencing the Diversity of ASEAN: Puppetry of Cambodia, Singapore, and Vietnam",
+    "exp_desc": "Audience are invited to experience the handling of puppets from different cultures.",
+    "recap_label": "Conference Recap by APA President, Dr Chua Soo Pong",
+    "spot_badge": "&starf; Our speaker",
+    "foot_home": "&larr; Back to Home",
+    "foot_pq": "Recent highlight: Gold Medal at the International Puppet Festival 2026, Phu Quoc &rarr;",
+    "foot_copy": "Designed &amp; Modernized with Puppetry Art Elegance <br> &copy; 2026 Htwe Oo Myanmar"
+  },
+  "mm": {
+    "nav_home": "ပင်မစာမျက်နှာ",
+    "hero_kicker": "ASEAN ရုပ်သေးအသင်း &bull; နှစ် (၂၀) ပြည့်",
+    "hero_title": "အာဆီယံ ရုပ်သေးအသင်း နှစ် (၂၀) ပြည့် ညီလာခံ",
+    "hero_theme": "အသိုင်းအဝိုင်း &bull; အမွေအနှစ် &bull; ဆန်းသစ်တီထွင်မှု",
+    "hero_intro": "မြန်မာ့ ရိုးရာ ကြိုးဆွဲရုပ်သေး (Yoke Th&eacute;) စင်္ကာပူကို ရောက်လာပါပြီ။ Art Director ဦးခင်မောင်ထွေးက အာဆီယံ ရုပ်သေးအသင်းရဲ့ နှစ် (၂၀) ပြည့် ညီလာခံမှာ ဟောပြောမှာဖြစ်ပြီး၊ နှစ်ပေါင်း ၂၀ ကြာ ကြိုးတွေကို ရှင်သန်အောင် ထိန်းသိမ်းလာခဲ့တဲ့ အတွေ့အကြုံတွေကို မျှဝေသွားမှာပါ။",
+    "hero_date": "စနေနေ့၊ 12 December 2026 &bull; မနက် 9:00 &ndash; ညနေ 6:00",
+    "hero_venue": "Singapore Chinese Cultural Centre, Recital Studio, Level 6",
+    "details_title": "ညီလာခံ အချက်အလက်များ",
+    "dl_date": "နေ့ရက်",
+    "dl_time": "အချိန်",
+    "dl_venue": "နေရာ",
+    "dl_presented": "ကျင်းပသူ",
+    "dl_supported": "ထောက်ပံ့သူ",
+    "dl_president": "APA ဥက္ကဋ္ဌ",
+    "dv_presented": "Singapore Chinese Cultural Centre (SCCC)",
+    "dv_supported": "Ministry of Culture, Community and Youth (MCCY)",
+    "dv_president": "Dr Chua Soo Pong",
+    "spot_title": "မီးမောင်းထိုးပြခြင်း &mdash; စင်္ကာပူမှာ ဦးခင်မောင်ထွေး",
+    "spot_session": "Panel Two: အနုပညာပုံစံ ဆန်းသစ်တီထွင်ခြင်း",
+    "spot_time": "စနေနေ့ 12 December 2026, နေ့လည် 1:25&ndash;1:50",
+    "spot_talk_label": "သူ့ဟောပြောချက်",
+    "talk_title": "Yoke th&eacute;, String Puppetry in Myanmar: Past and Present",
+    "talk_gloss": "မြန်မာ့ကြိုးဆွဲရုပ်သေး၏ အတိတ်နှင့် ပစ္စုပ္ပန်",
+    "spot_mod": "Moderator: Frankie Yeo, Mascots and Puppets Specialists",
+    "paper_label": "သူ့စာတမ်း",
+    "paper_title": "Keeping the Strings Alive: Two Decades of Practical Lessons, Adaptation, and Global Outreach with HTWE OO MYANMAR Traditional Puppet Theatre",
+    "abstract_label": "အကျဉ်းချုပ်",
+    "abs_p1": "မြန်မာ့ ရိုးရာ ကြိုးဆွဲရုပ်သေး (Yoke Th&eacute;) ဟာ အရှေ့တောင်အာရှမှာ အနုစိတ်ဆုံး စွမ်းဆောင်ရည် အနုပညာတွေထဲက တစ်ခုဖြစ်ပြီး၊ သမိုင်းကြောင်းအရ နန်းတော်တွင်း ဖျော်ဖြေမှု၊ ပညာပေးဆက်သွယ်မှုနဲ့ သတင်းနှင့် ကိုယ်ကျင့်တရား မျှဝေတဲ့ နည်းလမ်းအဖြစ် အသုံးတော်ခံခဲ့ပါတယ်။ ဒါပေမဲ့ လွန်ခဲ့တဲ့ ရာစုနှစ်အတွင်း နိုင်ငံရေး အကူးအပြောင်း၊ စီးပွားရေး အပြောင်းအလဲ၊ ဖျော်ဖြေမှု အလေ့အထတွေ ပြောင်းလဲလာမှုနဲ့ ဒစ်ဂျစ်တယ် မီဒီယာတွေ ထွန်းကားလာမှုတို့ကြောင့် ဒီရှေးဟောင်း အနုပညာဟာ ပျောက်ကွယ်လုနီးပါး ဖြစ်ခဲ့ရပါတယ်။",
+    "abs_p2": "ဒီစာတမ်းမှာ HTWE OO MYANMAR ရိုးရာ ရုပ်သေးဇာတ်ရုံရဲ့ နှစ်ပေါင်း ၂၀ (၂၀၀၆&ndash;၂၀၂၆) ခရီးကို ခြေရာခံထားပြီး၊ ကုန်သင်္ဘောအရာရှိ ဟောင်းတစ်ဦးက ယဉ်ကျေးမှု ထိန်းသိမ်းရေးသမား ဖြစ်လာကာ တည်ထောင်ခဲ့တဲ့ မိသားစုပိုင် လွတ်လပ်တဲ့ အဖွဲ့တစ်ခုရဲ့ အကြောင်းကို တင်ပြထားပါတယ်။ ကိုယ်တိုင် လက်တွေ့ အတွေ့အကြုံကို အခြေခံပြီး၊ ဒီလေ့လာမှုမှာ ရိုးရာ ရုပ်သေးပညာရှင်တွေ ရင်ဆိုင်နေရတဲ့ တည်ဆောက်ပိုင်းဆိုင်ရာ အခက်အခဲတွေ၊ လက်တွေ့ကျတဲ့ ရှင်သန်ရေး မဏ္ဍိုင် ၄ ခု ပါဝင်တဲ့ မူဘောင်၊ အာရှ၊ ဥရောပနဲ့ မြောက်အမေရိကတစ်လွှား နိုင်ငံတကာ ဖျော်ဖြေမှု ခရီးစဉ်တွေရဲ့ မှတ်တမ်းနဲ့၊ ဖွံ့ဖြိုးဆဲ နိုင်ငံတွေမှာ ရိုးရာ အနုပညာတွေကို နိုင်ငံတော် (သို့) နိုင်ငံခြား အထောက်အပံ့အပေါ် အမြဲတမ်း မှီခိုစရာမလိုဘဲ ရှင်သန်အောင် ထိန်းသိမ်းနိုင်မယ့် လက်တွေ့ အကြံပြုချက်တွေကို ဖော်ပြထားပါတယ်။",
+    "kw_label": "အဓိက စကားလုံးများ",
+    "kw_list": "Yoke Th&eacute;, Myanmar Puppetry, Intangible Cultural Heritage, Cultural Diplomacy, Performing Arts Management, Artistic Sustainability.",
+    "bios_title": "ဟောပြောသူများ အကြောင်း",
+    "bio_uhtwe_name": "ဦးခင်မောင်ထွေး",
+    "bio_uhtwe_role": "Art Director နှင့် Founder, HTWE OO MYANMAR ရိုးရာ ရုပ်သေးဇာတ်ရုံ",
+    "bio_uhtwe_cap": "ဦးခင်မောင်ထွေး ရုပ်သေးတစ်ရုပ်နဲ့",
+    "bio_uhtwe_p1": "HTWE OO MYANMAR ရိုးရာ ရုပ်သေးဇာတ်ရုံကို ၂၀၀၆ ခုနှစ်မှာ တည်ထောင်ခဲ့တဲ့ Founder နဲ့ Director ဖြစ်သူ ဦးခင်မောင်ထွေးဟာ မြန်မာ့ ရိုးရာ ကြိုးဆွဲရုပ်သေးကို ထိန်းသိမ်းမြှင့်တင်ဖို့ စိတ်အားထက်သန်တဲ့ ထောက်ခံအားပေးသူ တစ်ဦးဖြစ်ပါတယ်။ ရန်ကုန် နည်းပညာ တက္ကသိုလ် (Rangoon Institute of Technology) က စက်မှုအင်ဂျင်နီယာ ပညာနဲ့ သင်္ဘောဝန်ဆောင်မှုနဲ့ ခရီးသွားလုပ်ငန်း အတွေ့အကြုံတွေကို အခြေခံပြီး၊ ဇာတ်ရုံအပေါ် တစ်သက်လုံး ချစ်ခင်ခဲ့တဲ့ စိတ်အားထက်သန်မှုကို မြန်မာ့ ရုပ်သေးအမွေအနှစ်ကို ကာကွယ်တဲ့ အသက်မွေးဝမ်းကျောင်း ဖြစ်အောင် ပြောင်းလဲခဲ့ပါတယ်။",
+    "bio_uhtwe_p2": "ပုဂံ၊ မန္တလေးနဲ့ ရန်ကုန်တို့မှာ ရိုးရာ ယဉ်ကျေးမှု ဖျော်ဖြေမှုနဲ့ ရုပ်သေးဇာတ်ရုံတို့ကို လေ့လာခဲ့တဲ့ အတွေ့အကြုံကို အခြေခံပြီး၊ သူက HTWE OO MYANMAR ကို မိသားစုပိုင် ဇာတ်ရုံအဖွဲ့အဖြစ် ဦးဆောင်နေပါတယ်။ တည်ထောင်ချိန်ကတည်းက မြန်မာ့ ရိုးရာ ရုပ်သေး (marionette) ဖျော်ဖြေမှုတွေရဲ့ အနုပညာ၊ နည်းပညာနဲ့ ယဉ်ကျေးမှု အရေးပါမှုကို ထိန်းသိမ်းဖို့ အာရုံစိုက်ခဲ့ပြီး၊ ဒီထူးခြားတဲ့ စွမ်းဆောင်ရည် အနုပညာကို လူတွေ ဆက်လက် တန်ဖိုးထားစေဖို့ ကြိုးစားနေပါတယ်။",
+    "bio_uhtwe_p3": "သူ့ရဲ့ အနုပညာ အောင်မြင်မှုတွေထဲမှာ Prix Michael Meschke (ဆွီဒင်၊ ၂၀၂၀)၊ ဟနွိုင်းမှာ ကျင်းပတဲ့ 4th International Marionette Festival (၂၀၁၅) မှာ တစ်ဦးချင်း ဖျော်ဖြေမှု ရွှေဆုနဲ့ အဖွဲ့လိုက် ဖျော်ဖြေမှု ငွေဆု၊ Harmony World Puppet Festival (၂၀၁၄) မှာ Best Animation ဆုတို့ ပါဝင်ပါတယ်။ ဒီအောင်မြင်မှုတွေဟာ အနုပညာ အထူးချွန်ဆုံးဖြစ်အောင် ကြိုးစားမှုနဲ့ နောင်လာမယ့် မျိုးဆက်တွေအတွက် မြန်မာ့ ရိုးရာ ရုပ်သေးကို ထိန်းသိမ်းဖို့ သူ့ရဲ့ စိတ်အားထက်သန်မှုကို ထင်ဟပ်နေပါတယ်။",
+    "bio_tto_name": "တင်တင်ဦး",
+    "bio_tto_role": "Manager နှင့် အဓိက ရုပ်သေးဆရာ, HTWE OO MYANMAR ရိုးရာ ရုပ်သေးဇာတ်ရုံ",
+    "bio_tto_cap": "ဦးခင်မောင်ထွေးနှင့် တင်တင်ဦး ရုပ်သေးတွေနဲ့",
+    "bio_tto_p1": "တင်တင်ဦးဟာ မြန်မာ့ ရိုးရာ ရုပ်သေး ပညာရှင်တစ်ဦးဖြစ်ပြီး၊ ၂၀၀၆ ခုနှစ်မှာ ခင်ပွန်းနဲ့အတူ ပူးတွဲ တည်ထောင်ခဲ့တဲ့ HTWE OO MYANMAR ရိုးရာ ရုပ်သေးဇာတ်ရုံရဲ့ Manager နဲ့ အဓိက ရုပ်သေးဆရာ ဖြစ်ပါတယ်။",
+    "bio_tto_p2": "အဖွဲ့ စတင်ချိန်က သူဟာ နောက်ကွယ်က လုပ်ငန်းတွေ၊ စီမံခန့်ခွဲမှုနဲ့ ဖျော်ဖြေမှု ပြင်ဆင်မှုတွေကို အဓိက တာဝန်ယူခဲ့ပါတယ်။ အဖွဲ့ ကြီးထွားလာပြီး ဖျော်ဖြေမှု ကတိကဝတ်တွေ များလာတဲ့အခါ ဖျော်ဖြေသူ ရှားပါးမှုကို ဖြေရှင်းဖို့ သူကိုယ်တိုင် ရုပ်သေးဆရာ ဖြစ်လာခဲ့ပါတယ်။ နှစ်ပေါင်းများစွာ စိတ်အားထက်သန်မှုနဲ့ လက်တွေ့ အတွေ့အကြုံတို့ကြောင့် သူဟာ အဖွဲ့ရဲ့ အဓိက ရုပ်သေးဆရာတွေထဲက တစ်ဦး ဖြစ်လာခဲ့ပါတယ်။ အဲဒီနောက်ပိုင်း တင်တင်ဦးဟာ ဖျော်ဖြေမှုတွေမှာ တက်တက်ကြွကြွ ပါဝင်ခဲ့ပြီး နိုင်ငံတကာ ပွဲတော်တွေမှာ မြန်မာ့ ရိုးရာ ရုပ်သေးကို ကိုယ်စားပြုခဲ့ပါတယ်။ သူ့လုပ်ငန်းဟာ မြန်မာ့ ရိုးရာ ရုပ်သေးဇာတ်ရုံကို ထိန်းသိမ်း၊ မြှင့်တင်ပြီး ကမ္ဘာတစ်လွှားက ပရိသတ်တွေနဲ့ မျှဝေဖို့ သူ့ရဲ့ စိတ်ဆန္ဒကို ထင်ဟပ်နေပါတယ်။",
+    "bio_tto_p3": "သူရဲ့ အောင်မြင်မှုတွေထဲမှာ ဘန်ကောက်မှာ ကျင်းပတဲ့ Harmony World Puppet Carnival 2014 မှာ Best Animation အမျိုးအစား ငွေဆု၊ မီလန်မှာ Spazio Teatro No&rsquo;hma က ကျင်းပတဲ့ XVII Edition International Prize &ldquo;Il Teatro Nudo&rdquo; di Teresa Pomodoro (၂၀၂၆) မှာ Audience Jury Award တို့ ပါဝင်ပါတယ်။ ၂၀၁၅ ခုနှစ် ဟနွိုင်း 4th International Marionette Festival မှာလည်း ပါဝင်ခဲ့ပါတယ်။ ရိုးရာ ရုပ်သေးကို စီမံခန့်ခွဲပြီး ဖျော်ဖြေခဲ့တဲ့ အတွေ့အကြုံ နှစ်ပေါင်း ၂၀ နီးပါးနဲ့ တင်တင်ဦးဟာ မြန်မာ့ရုပ်သေး အမွေအနှစ် ဖွံ့ဖြိုးတိုးတက်ရေးနဲ့ နိုင်ငံတကာ အသိအမှတ်ပြုမှု ရရှိရေးအတွက် ဆက်လက် ပံ့ပိုးနေပါတယ်။",
+    "sched_title": "တစ်နေ့တာ အစီအစဉ် &mdash; စနေနေ့၊ 12 December 2026",
+    "panel1_name": "Panel One: လူထုကြား ရုပ်သေးပညာ ပျံ့နှံ့အောင် လုပ်ဆောင်ခြင်း",
+    "panel1_sub": "Community Engagement",
+    "panel2_name": "Panel Two: အနုပညာပုံစံ ဆန်းသစ်တီထွင်ခြင်း",
+    "panel2_sub": "Innovation of the Art Form",
+    "panel3_name": "Panel Three: ရိုးရာရုပ်သေးပြဇာတ်တွေ ရင်ဆိုင်နေရတဲ့ စိန်ခေါ်မှုများ",
+    "panel3_sub": "Challenges for Traditional Puppet Theatre",
+    "mod_label": "ဦးဆောင်သူ",
+    "opening_label": "စာရင်းသွင်းခြင်းနှင့် ဖွင့်ပွဲ အခမ်းအနား",
+    "opening_desc": "APA ဥက္ကဋ္ဌ Dr Chua Soo Pong ရဲ့ ကြိုဆိုနှုတ်ခွန်းဆက်စကားနဲ့ ညီလာခံတက်ရောက်သူတွေကို အမှတ်တရ လက်ဆောင်ပေးအပ်ခြင်း။",
+    "break_tea": "လက်ဖက်ရည် နားချိန်",
+    "break_lunch": "နေ့လည်စာ နားချိန်",
+    "break_film": "ရုပ်ရှင်ပြသခြင်း &mdash; Grace Leong (UNIMA Singapore) ရဲ့ မှတ်တမ်းရုပ်ရှင် ၂ ကား",
+    "qa_label": "မေးမြန်းဖြေကြားခြင်း",
+    "exp_title": "Experiencing the Diversity of ASEAN: Puppetry of Cambodia, Singapore, and Vietnam",
+    "exp_desc": "ပရိသတ်တွေ မတူညီတဲ့ ယဉ်ကျေးမှုတွေက ရုပ်သေးတွေကို ကိုယ်တိုင် ကိုင်တွယ် စမ်းသပ်နိုင်ပါတယ်။",
+    "recap_label": "APA ဥက္ကဋ္ဌ Dr Chua Soo Pong ရဲ့ ညီလာခံ ပြန်လည်သုံးသပ်ချက်",
+    "spot_badge": "&starf; ကျွန်တော်တို့ရဲ့ ဟောပြောသူ",
+    "foot_home": "&larr; ပင်မစာမျက်နှာသို့ ပြန်သွားရန်",
+    "foot_pq": "လတ်တလော ထူးခြားချက် &mdash; Phu Quoc နိုင်ငံတကာ ရုပ်သေးပွဲတော်မှာ ရွှေတံဆိပ် &rarr;",
+    "foot_copy": "Designed &amp; Modernized with Puppetry Art Elegance <br> &copy; 2026 Htwe Oo Myanmar"
+  }
+};
+		var currentLang = 'en';
+		function switchLanguage(lang) {
+			currentLang = lang;
+			document.querySelectorAll('[data-i18n]').forEach(function (el) {
+				var key = el.getAttribute('data-i18n');
+				if (translations[lang] && translations[lang][key] !== undefined) {
+					el.innerHTML = translations[lang][key];
+				}
+			});
+			document.querySelectorAll('#btn-en').forEach(function (b) { b.classList.toggle('active', lang === 'en'); });
+			document.querySelectorAll('#btn-mm').forEach(function (b) { b.classList.toggle('active', lang === 'mm'); });
+		}
+		function toggleTheme() {
+			var body = document.body;
+			var next = body.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+			body.setAttribute('data-theme', next);
+			document.getElementById('theme-toggle').innerHTML = next === 'light' ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+			try { localStorage.setItem('theme', next); } catch (e) {}
+		}
+		try {
+			var saved = localStorage.getItem('theme');
+			if (saved === 'light' || saved === 'dark') {
+				document.body.setAttribute('data-theme', saved);
+				if (saved === 'light') document.getElementById('theme-toggle').innerHTML = '<i class="fa-solid fa-sun"></i>';
+			}
+		} catch (e) {}
+	</script>
+</body>
+</html>
