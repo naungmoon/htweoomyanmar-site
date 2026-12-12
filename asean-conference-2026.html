@@ -704,6 +704,20 @@
 		.sched-highlight{background:rgba(255,215,0,.13)!important;border-left:4px solid var(--primary-gold)}
 		.spot-pill{display:inline-block;background:var(--primary-gold);color:#1a1200;font-size:.72rem;font-weight:700;border-radius:999px;padding:.1rem .55rem;margin-left:.35rem;vertical-align:middle}
 		@media(max-width:576px){.sched-time{flex-basis:92px;font-size:.78rem}.detail-row .dl{flex-basis:96px}.bio-img{height:200px}}
+		.gal-pills{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0 .2rem}
+		.gal-pill{border:1px solid rgba(255,215,0,.45);border-radius:999px;padding:.18rem .7rem;font-size:.8rem;color:var(--primary-gold);text-decoration:none}
+		.gal-pill:hover{background:rgba(255,215,0,.14);color:var(--primary-gold)}
+		.gal-sub{margin-top:1.7rem;scroll-margin-top:76px}
+		.gal-sub h3{font-size:1.12rem}
+		.gal-talk{font-style:italic;opacity:.85;font-size:.9rem;margin-bottom:.7rem}
+		.gal-grid{columns:2;column-gap:.7rem}
+		@media(min-width:700px){.gal-grid{columns:3}}
+		.gal-fig{break-inside:avoid;margin:0 0 .7rem}
+		.gal-fig img,.gal-fig video{width:100%;display:block;border-radius:10px;border:1px solid rgba(255,215,0,.3)}
+		.gal-cap{font-size:.8rem;opacity:.85;padding:.35rem .15rem 0;line-height:1.55}
+		.gal-myanmar{border:2px solid rgba(255,215,0,.75);border-radius:14px;padding:1rem 1rem .4rem;background:rgba(255,215,0,.06);box-shadow:0 0 0 1px rgba(255,215,0,.25),0 12px 34px rgba(0,0,0,.35)}
+		.gal-myanmar .gal-grid{columns:1}
+		@media(min-width:640px){.gal-myanmar .gal-grid{columns:2}}
 	</style>
 </head>
 <body class="animated-bg" data-theme="dark">
@@ -767,6 +781,148 @@
 				<div class="detail-row"><div class="dl" data-i18n="vis_kids_label">ကလေးများ</div><div data-i18n="vis_kids">မွေးကင်းစ ကလေးငယ်များနှင့် 12 နှစ်အောက် ကလေးများ တက်ရောက်၍ မရပါ</div></div>
 				<div class="detail-row"><div class="dl" data-i18n="vis_food_label">အစားအသောက်</div><div data-i18n="vis_food">မနက်စာ၊ နေ့လည်စာနှင့် ညနေလက်ဖက်ရည် စီစဉ်ပေးထားပါတယ် (buffet က halal ဖြစ်ပါတယ်)</div></div>
 				<div class="detail-row"><div class="dl" data-i18n="vis_exhib_label">ပြခန်း</div><div data-i18n="vis_exhib">အာဆီယံ ရုပ်သေး ပုံစံမျိုးစုံ ပြခန်းလေး ရှိပါတယ် &mdash; Wayang Kulit၊ glove၊ rod နှင့် marionette ရုပ်သေးများ</div></div>
+			</div>
+		</section>
+		<section class="my-4" id="conference-day">
+			<div class="art-card">
+				<h2 class="text-warning h4 fw-bold mb-2"><i class="fa-solid fa-camera me-2"></i><span data-i18n="gal_title">ညီလာခံနေ့ မှတ်တမ်း &mdash; စနေနေ့၊ 12 December 2026</span></h2>
+				<p class="mb-1" data-i18n="gal_intro">Singapore Chinese Cultural Centre မှာ ကျင်းပခဲ့တဲ့ ညီလာခံနေ့က ဓာတ်ပုံများ &mdash; အာဆီယံ ၁၀ နိုင်ငံက သူတို့ရဲ့ ရုပ်သေးအစဉ်အလာတွေကို မျှဝေခဲ့ကြပြီး၊ ဦးခင်မောင်ထွေးက Panel Two မှာ မြန်မာ့ကြိုးဆွဲရုပ်သေး (Yoke th&eacute;) အကြောင်း ဟောပြောခဲ့ပါတယ်။ ပုံကို နှိပ်ရင် အကြီးကြည့်နိုင်ပါတယ်။</p>
+				<div class="gal-pills">
+					<a class="gal-pill" href="#gal-opening" data-i18n="gal_pill_opening">🎉 ပွဲအဖွင့်</a>
+					<a class="gal-pill" href="#gal-vietnam" data-i18n="gal_pill_vietnam">🇻🇳 ဗီယက်နမ်</a>
+					<a class="gal-pill" href="#gal-cambodia" data-i18n="gal_pill_cambodia">🇰🇭 ကမ္ဘောဒီးယား</a>
+					<a class="gal-pill" href="#gal-brunei" data-i18n="gal_pill_brunei">🇧🇳 ဘရူနိုင်း</a>
+					<a class="gal-pill" href="#gal-thailand" data-i18n="gal_pill_thailand">🇹🇭 ထိုင်း</a>
+					<a class="gal-pill" href="#gal-qa" data-i18n="gal_pill_qa">💬 မေးမြန်းဖြေကြားခြင်း</a>
+					<a class="gal-pill" href="#gal-laos" data-i18n="gal_pill_laos">🇱🇦 လာအို</a>
+					<a class="gal-pill" href="#gal-singapore" data-i18n="gal_pill_singapore">🇸🇬 စင်္ကာပူ</a>
+					<a class="gal-pill" href="#gal-myanmar" data-i18n="gal_pill_myanmar">🇲🇲 မြန်မာ &starf;</a>
+					<a class="gal-pill" href="#gal-malaysia" data-i18n="gal_pill_malaysia">🇲🇾 မလေးရှား</a>
+					<a class="gal-pill" href="#gal-indonesia" data-i18n="gal_pill_indonesia">🇮🇩 အင်ဒိုနီးရှား</a>
+					<a class="gal-pill" href="#gal-philippines" data-i18n="gal_pill_philippines">🇵🇭 ဖိလစ်ပိုင်</a>
+					<a class="gal-pill" href="#gal-awards" data-i18n="gal_pill_awards">🏆 ဆုပြားနှင့် ပြခန်း</a>
+				</div>
+				<div class="gal-sub" id="gal-opening">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_opening_h">🎉 ပွဲအဖွင့်</h3>
+					<p class="gal-talk" data-i18n="gal_opening_talk">စာရင်းသွင်းခြင်း၊ ဖွင့်ပွဲ အခမ်းအနားနှင့် ကြိုဆိုနှုတ်ခွန်းဆက်စကား &mdash; Recital Studio, Singapore Chinese Cultural Centre</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><video controls preload="metadata" playsinline poster="images/asean-conference-2026/opening-welcome-poster.jpg" src="images/asean-conference-2026/opening-welcome.mp4"></video><figcaption class="gal-cap" data-i18n="gal_cap_video">🎬 ကြိုဆိုနှုတ်ခွန်းဆက်စကား</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/opening-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/opening-1.jpg" alt="Opening of the ASEAN Puppetry Association 20th Anniversary Conference, Recital Studio" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_mc">ညီလာခံ စတင်ဖွင့်လှစ်ခြင်း</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/opening-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/opening-2.jpg" alt="Delegates in traditional dress at the conference" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_delegates">ရိုးရာဝတ်စုံများနှင့် တက်ရောက်သူများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/opening-3.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/opening-3.jpg" alt="Full house at the Recital Studio, Singapore Chinese Cultural Centre" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_hall">Recital Studio ခန်းမအပြည့် တက်ရောက်သူများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/opening-4.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/opening-4.jpg" alt="Conference delegates from across ASEAN" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_hall2">အာဆီယံတစ်လွှားမှ တက်ရောက်သူများ</figcaption></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-vietnam">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_vietnam_h">🇻🇳 ဗီယက်နမ်</h3>
+					<p class="gal-talk" data-i18n="gal_vietnam_talk">&ldquo;Tradition, Innovation and International Collaboration: The Development of Vietnamese Puppetry&rdquo; (ဗီယက်နမ် ရုပ်သေးပညာ ဖွံ့ဖြိုးတိုးတက်မှု)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/vietnam-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/vietnam-1.jpg" alt="Vietnam presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/vietnam-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/vietnam-2.jpg" alt="Vietnam presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/vietnam-3.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/vietnam-3.jpg" alt="Vietnam presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/vietnam-4.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/vietnam-4.jpg" alt="Vietnam presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-cambodia">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_cambodia_h">🇰🇭 ကမ္ဘောဒီးယား</h3>
+					<p class="gal-talk" data-i18n="gal_cambodia_talk">Sbek Thom အရိပ်ရုပ်သေး &mdash; Wat Bo အဖွဲ့၊ Siem Reap</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/cambodia-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/cambodia-1.jpg" alt="Cambodia Sbek Thom shadow puppetry presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/cambodia-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/cambodia-2.jpg" alt="Cambodia Sbek Thom shadow puppetry presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/cambodia-3.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/cambodia-3.jpg" alt="Cambodia Sbek Thom shadow puppetry presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/cambodia-4.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/cambodia-4.jpg" alt="Cambodia Sbek Thom shadow puppetry presentation" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-brunei">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_brunei_h">🇧🇳 ဘရူနိုင်း</h3>
+					<p class="gal-talk" data-i18n="gal_brunei_talk">&ldquo;Bringing Brunei Folktales to Life&rdquo; (ဘရူနိုင်း ရိုးရာပုံပြင်များကို ရုပ်သေးဖြင့် အသက်သွင်းခြင်း)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/brunei-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/brunei-1.jpg" alt="Brunei presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/brunei-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/brunei-2.jpg" alt="Brunei presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-thailand">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_thailand_h">🇹🇭 ထိုင်း</h3>
+					<p class="gal-talk" data-i18n="gal_thailand_talk">&ldquo;Breathing Wood and Dancing Shadows&rdquo; (ခေတ်ပြိုင် ထိုင်းရုပ်သေးဆရာများ၏ ရှင်သန်ရေး ပုံစံနှစ်မျိုး)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/thailand-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/thailand-1.jpg" alt="Thailand presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/thailand-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/thailand-2.jpg" alt="Thailand presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-qa">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_qa_h">💬 မေးမြန်းဖြေကြားခြင်း &mdash; Panel One</h3>
+					<p class="gal-talk" data-i18n="gal_qa_talk">Panel One ဟောပြောသူများ ပရိသတ်မေးခွန်းများကို ဖြေကြားခြင်း</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/qa-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/qa-1.jpg" alt="Panel One question and answer session" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/qa-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/qa-2.jpg" alt="Panel One question and answer session" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-laos">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_laos_h">🇱🇦 လာအို</h3>
+					<p class="gal-talk" data-i18n="gal_laos_talk">&ldquo;Overview of Lao Puppetry Theatre&rdquo; (လာအို ရုပ်သေးဇာတ်ရုံ အကျဉ်းချုပ်)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/laos-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/laos-1.jpg" alt="Laos presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/laos-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/laos-2.jpg" alt="Laos presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-singapore">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_singapore_h">🇸🇬 စင်္ကာပူ</h3>
+					<p class="gal-talk" data-i18n="gal_singapore_talk">&ldquo;My Journey of Making Puppets and Creating Puppet Shows&rdquo; (ရုပ်သေးလုပ်ခြင်းနှင့် ရုပ်သေးပွဲများ ဖန်တီးခြင်း ခရီး &mdash; ကြိုးဆွဲရုပ်သေး သရုပ်ပြ)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/singapore-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/singapore-1.jpg" alt="Singapore marionette demonstration" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/singapore-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/singapore-2.jpg" alt="Singapore puppet show demonstration" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub gal-myanmar" id="gal-myanmar">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_myanmar_h">🇲🇲 မြန်မာ &starf;</h3>
+					<p class="gal-talk" data-i18n="gal_myanmar_talk">ဦးခင်မောင်ထွေး &mdash; &ldquo;Yoke th&eacute;, String Puppetry in Myanmar: Past and Present&rdquo; (Panel Two၊ နေ့လည် 1:25&ndash;1:50)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/myanmar-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/myanmar-1.jpg" alt="U Khin Maung Htwe presenting Yoke the, String Puppetry in Myanmar: Past and Present" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_myanmar1">ဦးခင်မောင်ထွေး ဟောပြောနေစဉ် &mdash; &ldquo;still authentic&rdquo; (မူရင်းအတိုင်း စစ်မှန်ဆဲ)</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/myanmar-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/myanmar-2.jpg" alt="U Khin Maung Htwe presenting the Htwe Oo Myanmar programme" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_myanmar2">တိရစ္ဆာန်အက၊ ဇော်ဂျီအက၊ နန်းတွင်းအကနှင့် ဂန္ထဝင်အဆုံးသတ်</figcaption></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-malaysia">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_malaysia_h">🇲🇾 မလေးရှား</h3>
+					<p class="gal-talk" data-i18n="gal_malaysia_talk">Wayang Kulit Kelantan (Kelantan အရိပ်ရုပ်သေး &mdash; tok dalang ဆရာကြီး၏ ဖျော်ဖြေမှုဟန်)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/malaysia-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/malaysia-1.jpg" alt="Malaysia Wayang Kulit Kelantan presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/malaysia-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/malaysia-2.jpg" alt="Malaysia Wayang Kulit Kelantan presentation" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-indonesia">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_indonesia_h">🇮🇩 အင်ဒိုနီးရှား</h3>
+					<p class="gal-talk" data-i18n="gal_indonesia_talk">&ldquo;From Shadow to Living Body&rdquo; (အရိပ်မှ အသက်ရှိခန္ဓာသို့ &mdash; Wayang Kulit နှင့် Wayang Wong ဆက်နွယ်မှု)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/indonesia-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/indonesia-1.jpg" alt="Indonesia Wayang Kulit and Wayang Wong presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/indonesia-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/indonesia-2.jpg" alt="Indonesia Wayang Kulit and Wayang Wong presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/indonesia-3.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/indonesia-3.jpg" alt="Indonesia Wayang Kulit and Wayang Wong presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/indonesia-4.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/indonesia-4.jpg" alt="Indonesia Wayang Kulit and Wayang Wong presentation" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/indonesia-5.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/indonesia-5.jpg" alt="Indonesia Wayang Kulit and Wayang Wong presentation" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-philippines">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_philippines_h">🇵🇭 ဖိလစ်ပိုင်</h3>
+					<p class="gal-talk" data-i18n="gal_philippines_talk">&ldquo;Negotiating Lineage: Innovation and Tradition in Philippine Puppetry&rdquo; (ဖိလစ်ပိုင် ရုပ်သေးပညာတွင် ဆန်းသစ်မှုနှင့် အစဉ်အလာ)</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/philippines-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/philippines-1.jpg" alt="Philippines presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/philippines-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/philippines-2.jpg" alt="Philippines presentation at the ASEAN puppetry conference" loading="lazy"></a></figure>
+					</div>
+				</div>
+				<div class="gal-sub" id="gal-awards">
+					<h3 class="text-warning fw-bold mb-1" data-i18n="gal_awards_h">🏆 ဂုဏ်ပြုဆုပြားနှင့် ရုပ်သေးပြခန်းလေး</h3>
+					<p class="gal-talk" data-i18n="gal_awards_talk">ဖိတ်ကြားဟောပြောသူများကို ဂုဏ်ပြုဆုပြားများ ပေးအပ်ခဲ့ပြီး၊ တက်ရောက်သူများက အာဆီယံ ရုပ်သေးပြခန်းလေးကို လှည့်လည်ကြည့်ရှုခဲ့ကြပါတယ်</p>
+					<div class="gal-grid">
+					<figure class="gal-fig"><a href="images/asean-conference-2026/award-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/award-1.jpg" alt="U Khin Maung Htwe holding his Award of Appreciation plaque with fellow invited speakers" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_award_group">ဦးခင်မောင်ထွေး (အနီရင့်ရောင် ရိုးရာဝတ်စုံ) က ဖိတ်ကြားဟောပြောသူများနှင့်အတူ ဂုဏ်ပြုဆုပြား ကိုင်ဆောင်ထားစဉ်</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/award-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/award-2.jpg" alt="Award of Appreciation plaques in blue cases" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_plaques">ဖိတ်ကြားဟောပြောသူများအတွက် ဂုဏ်ပြုဆုပြားများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-1.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-1.jpg" alt="Visitors photographing Myanmar Mintha, Minthamee and Zawgyi string puppets" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib1">မြန်မာ့ မင်းသား၊ မင်းသမီးနှင့် ဇော်ဂျီ ကြိုးဆွဲရုပ်သေးများကို ဧည့်သည်များ ဓာတ်ပုံရိုက်နေစဉ်</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-2.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-2.jpg" alt="Visitors at the Myanmar string puppet rack" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib2">မြန်မာရုပ်သေး စင်နားတွင်</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-3.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-3.jpg" alt="Mini exhibition of ASEAN puppets" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib3">ရုပ်သေးပြခန်းလေး</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-4.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-4.jpg" alt="Myanmar string puppets on display" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib4">ပြသထားသော မြန်မာ့ ကြိုးဆွဲရုပ်သေးများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-5.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-5.jpg" alt="Thai rod puppet and wayang kulit shadow puppets on display" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib5">ထိုင်း rod ရုပ်သေးနှင့် wayang kulit အရိပ်ရုပ်သေးများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-6.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-6.jpg" alt="Chinese glove puppets on display" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib6">တရုတ် glove ရုပ်သေးများ</figcaption></figure>
+					<figure class="gal-fig"><a href="images/asean-conference-2026/exhibition-7.jpg" target="_blank" rel="noopener"><img src="images/asean-conference-2026/exhibition-7.jpg" alt="Cambodia large Sbek Thom leather shadow puppets on display" loading="lazy"></a><figcaption class="gal-cap" data-i18n="gal_cap_exhib7">ကမ္ဘောဒီးယား Sbek Thom သားရေအရိပ်ရုပ်သေးကြီးများ</figcaption></figure>
+					</div>
+				</div>
 			</div>
 		</section>
 		<section class="my-4">
@@ -919,6 +1075,63 @@
     "exp_desc": "Audience are invited to experience the handling of puppets from different cultures.",
     "recap_label": "Conference Recap by APA President, Dr Chua Soo Pong",
     "spot_badge": "&starf; Our speaker",
+    "gal_title": "Conference Day &mdash; Saturday, 12 December 2026",
+    "gal_intro": "Photos from the conference day at the Singapore Chinese Cultural Centre &mdash; ten ASEAN countries sharing their puppetry traditions, with U Khin Maung Htwe presenting Myanmar&rsquo;s Yoke th&eacute; in Panel Two. Tap any photo to see it larger.",
+    "gal_pill_opening": "🎉 Opening",
+    "gal_pill_vietnam": "🇻🇳 Vietnam",
+    "gal_pill_cambodia": "🇰🇭 Cambodia",
+    "gal_pill_brunei": "🇧🇳 Brunei",
+    "gal_pill_thailand": "🇹🇭 Thailand",
+    "gal_pill_qa": "💬 Q&amp;A",
+    "gal_pill_laos": "🇱🇦 Laos",
+    "gal_pill_singapore": "🇸🇬 Singapore",
+    "gal_pill_myanmar": "🇲🇲 Myanmar &starf;",
+    "gal_pill_malaysia": "🇲🇾 Malaysia",
+    "gal_pill_indonesia": "🇮🇩 Indonesia",
+    "gal_pill_philippines": "🇵🇭 Philippines",
+    "gal_pill_awards": "🏆 Awards &amp; Exhibition",
+    "gal_opening_h": "🎉 Opening",
+    "gal_opening_talk": "Registration, opening ceremony and welcome speech &mdash; Recital Studio, Singapore Chinese Cultural Centre",
+    "gal_cap_mc": "The conference opens",
+    "gal_cap_delegates": "Delegates in traditional dress",
+    "gal_cap_hall": "A full house at the Recital Studio",
+    "gal_cap_hall2": "Delegates from across ASEAN",
+    "gal_cap_video": "🎬 Welcome speech",
+    "gal_vietnam_h": "🇻🇳 Vietnam",
+    "gal_vietnam_talk": "&ldquo;Tradition, Innovation and International Collaboration: The Development of Vietnamese Puppetry&rdquo;",
+    "gal_cambodia_h": "🇰🇭 Cambodia",
+    "gal_cambodia_talk": "Sbek Thom shadow puppetry &mdash; Wat Bo troupe, Siem Reap",
+    "gal_brunei_h": "🇧🇳 Brunei",
+    "gal_brunei_talk": "&ldquo;Bringing Brunei Folktales to Life: Puppetry, Storytelling and Mini Theatre in Cerita Bayangan and Rumah Pusaka&rdquo;",
+    "gal_thailand_h": "🇹🇭 Thailand",
+    "gal_thailand_talk": "&ldquo;Breathing Wood and Dancing Shadows: Dual Survival Models of Contemporary Thai Puppeteers&rdquo;",
+    "gal_qa_h": "💬 Q&amp;A &mdash; Panel One",
+    "gal_qa_talk": "Panel One speakers take questions from the floor",
+    "gal_laos_h": "🇱🇦 Laos",
+    "gal_laos_talk": "&ldquo;Overview of Lao Puppetry Theatre&rdquo;",
+    "gal_singapore_h": "🇸🇬 Singapore",
+    "gal_singapore_talk": "&ldquo;My Journey of Making Puppets and Creating Puppet Shows&rdquo; &mdash; with a marionette demonstration",
+    "gal_myanmar_h": "🇲🇲 Myanmar &starf;",
+    "gal_myanmar_talk": "U Khin Maung Htwe &mdash; &ldquo;Yoke th&eacute;, String Puppetry in Myanmar: Past and Present&rdquo; (Panel Two, 1:25&ndash;1:50 PM)",
+    "gal_cap_myanmar1": "U Khin Maung Htwe presenting his programme &mdash; &ldquo;still authentic&rdquo;",
+    "gal_cap_myanmar2": "Animal dances, Zawgyi dance, royal court dance and the classical finale",
+    "gal_malaysia_h": "🇲🇾 Malaysia",
+    "gal_malaysia_talk": "Wayang Kulit Kelantan &mdash; the performance style of a Kelantan tok dalang (shadow-puppet master)",
+    "gal_indonesia_h": "🇮🇩 Indonesia",
+    "gal_indonesia_talk": "&ldquo;From Shadow to Living Body: The Relationship Between Wayang Kulit and Wayang Wong&rdquo;",
+    "gal_philippines_h": "🇵🇭 Philippines",
+    "gal_philippines_talk": "&ldquo;Negotiating Lineage: Innovation and Tradition in Philippine Puppetry&rdquo;",
+    "gal_awards_h": "🏆 Award of Appreciation &amp; Mini Exhibition",
+    "gal_awards_talk": "Invited speakers received Award of Appreciation plaques, and delegates explored a mini exhibition of ASEAN puppets",
+    "gal_cap_award_group": "U Khin Maung Htwe (in maroon traditional dress) holds his Award of Appreciation plaque with fellow invited speakers",
+    "gal_cap_plaques": "Award of Appreciation plaques for the invited speakers",
+    "gal_cap_exhib1": "Visitors photograph Myanmar&rsquo;s Mintha, Minthamee and Zawgyi string puppets",
+    "gal_cap_exhib2": "At the Myanmar puppet rack",
+    "gal_cap_exhib3": "The mini exhibition",
+    "gal_cap_exhib4": "Myanmar string puppets on display",
+    "gal_cap_exhib5": "Thai rod puppet and wayang kulit shadow puppets",
+    "gal_cap_exhib6": "Chinese glove puppets",
+    "gal_cap_exhib7": "Cambodia&rsquo;s large Sbek Thom leather shadow puppets",
     "foot_home": "&larr; Back to Home",
     "foot_pq": "Recent highlight: Gold Medal at the International Puppet Festival 2026, Phu Quoc &rarr;",
     "foot_copy": "Designed &amp; Modernized with Puppetry Art Elegance <br> &copy; 2026 Htwe Oo Myanmar"
@@ -997,6 +1210,63 @@
     "exp_desc": "ပရိသတ်တွေ မတူညီတဲ့ ယဉ်ကျေးမှုတွေက ရုပ်သေးတွေကို ကိုယ်တိုင် ကိုင်တွယ် စမ်းသပ်နိုင်ပါတယ်။",
     "recap_label": "APA ဥက္ကဋ္ဌ Dr Chua Soo Pong ရဲ့ ညီလာခံ ပြန်လည်သုံးသပ်ချက်",
     "spot_badge": "&starf; ကျွန်တော်တို့ရဲ့ ဟောပြောသူ",
+    "gal_title": "ညီလာခံနေ့ မှတ်တမ်း &mdash; စနေနေ့၊ 12 December 2026",
+    "gal_intro": "Singapore Chinese Cultural Centre မှာ ကျင်းပခဲ့တဲ့ ညီလာခံနေ့က ဓာတ်ပုံများ &mdash; အာဆီယံ ၁၀ နိုင်ငံက သူတို့ရဲ့ ရုပ်သေးအစဉ်အလာတွေကို မျှဝေခဲ့ကြပြီး၊ ဦးခင်မောင်ထွေးက Panel Two မှာ မြန်မာ့ကြိုးဆွဲရုပ်သေး (Yoke th&eacute;) အကြောင်း ဟောပြောခဲ့ပါတယ်။ ပုံကို နှိပ်ရင် အကြီးကြည့်နိုင်ပါတယ်။",
+    "gal_pill_opening": "🎉 ပွဲအဖွင့်",
+    "gal_pill_vietnam": "🇻🇳 ဗီယက်နမ်",
+    "gal_pill_cambodia": "🇰🇭 ကမ္ဘောဒီးယား",
+    "gal_pill_brunei": "🇧🇳 ဘရူနိုင်း",
+    "gal_pill_thailand": "🇹🇭 ထိုင်း",
+    "gal_pill_qa": "💬 မေးမြန်းဖြေကြားခြင်း",
+    "gal_pill_laos": "🇱🇦 လာအို",
+    "gal_pill_singapore": "🇸🇬 စင်္ကာပူ",
+    "gal_pill_myanmar": "🇲🇲 မြန်မာ &starf;",
+    "gal_pill_malaysia": "🇲🇾 မလေးရှား",
+    "gal_pill_indonesia": "🇮🇩 အင်ဒိုနီးရှား",
+    "gal_pill_philippines": "🇵🇭 ဖိလစ်ပိုင်",
+    "gal_pill_awards": "🏆 ဆုပြားနှင့် ပြခန်း",
+    "gal_opening_h": "🎉 ပွဲအဖွင့်",
+    "gal_opening_talk": "စာရင်းသွင်းခြင်း၊ ဖွင့်ပွဲ အခမ်းအနားနှင့် ကြိုဆိုနှုတ်ခွန်းဆက်စကား &mdash; Recital Studio, Singapore Chinese Cultural Centre",
+    "gal_cap_mc": "ညီလာခံ စတင်ဖွင့်လှစ်ခြင်း",
+    "gal_cap_delegates": "ရိုးရာဝတ်စုံများနှင့် တက်ရောက်သူများ",
+    "gal_cap_hall": "Recital Studio ခန်းမအပြည့် တက်ရောက်သူများ",
+    "gal_cap_hall2": "အာဆီယံတစ်လွှားမှ တက်ရောက်သူများ",
+    "gal_cap_video": "🎬 ကြိုဆိုနှုတ်ခွန်းဆက်စကား",
+    "gal_vietnam_h": "🇻🇳 ဗီယက်နမ်",
+    "gal_vietnam_talk": "&ldquo;Tradition, Innovation and International Collaboration: The Development of Vietnamese Puppetry&rdquo; (ဗီယက်နမ် ရုပ်သေးပညာ ဖွံ့ဖြိုးတိုးတက်မှု)",
+    "gal_cambodia_h": "🇰🇭 ကမ္ဘောဒီးယား",
+    "gal_cambodia_talk": "Sbek Thom အရိပ်ရုပ်သေး &mdash; Wat Bo အဖွဲ့၊ Siem Reap",
+    "gal_brunei_h": "🇧🇳 ဘရူနိုင်း",
+    "gal_brunei_talk": "&ldquo;Bringing Brunei Folktales to Life&rdquo; (ဘရူနိုင်း ရိုးရာပုံပြင်များကို ရုပ်သေးဖြင့် အသက်သွင်းခြင်း)",
+    "gal_thailand_h": "🇹🇭 ထိုင်း",
+    "gal_thailand_talk": "&ldquo;Breathing Wood and Dancing Shadows&rdquo; (ခေတ်ပြိုင် ထိုင်းရုပ်သေးဆရာများ၏ ရှင်သန်ရေး ပုံစံနှစ်မျိုး)",
+    "gal_qa_h": "💬 မေးမြန်းဖြေကြားခြင်း &mdash; Panel One",
+    "gal_qa_talk": "Panel One ဟောပြောသူများ ပရိသတ်မေးခွန်းများကို ဖြေကြားခြင်း",
+    "gal_laos_h": "🇱🇦 လာအို",
+    "gal_laos_talk": "&ldquo;Overview of Lao Puppetry Theatre&rdquo; (လာအို ရုပ်သေးဇာတ်ရုံ အကျဉ်းချုပ်)",
+    "gal_singapore_h": "🇸🇬 စင်္ကာပူ",
+    "gal_singapore_talk": "&ldquo;My Journey of Making Puppets and Creating Puppet Shows&rdquo; (ရုပ်သေးလုပ်ခြင်းနှင့် ရုပ်သေးပွဲများ ဖန်တီးခြင်း ခရီး &mdash; ကြိုးဆွဲရုပ်သေး သရုပ်ပြ)",
+    "gal_myanmar_h": "🇲🇲 မြန်မာ &starf;",
+    "gal_myanmar_talk": "ဦးခင်မောင်ထွေး &mdash; &ldquo;Yoke th&eacute;, String Puppetry in Myanmar: Past and Present&rdquo; (Panel Two၊ နေ့လည် 1:25&ndash;1:50)",
+    "gal_cap_myanmar1": "ဦးခင်မောင်ထွေး ဟောပြောနေစဉ် &mdash; &ldquo;still authentic&rdquo; (မူရင်းအတိုင်း စစ်မှန်ဆဲ)",
+    "gal_cap_myanmar2": "တိရစ္ဆာန်အက၊ ဇော်ဂျီအက၊ နန်းတွင်းအကနှင့် ဂန္ထဝင်အဆုံးသတ်",
+    "gal_malaysia_h": "🇲🇾 မလေးရှား",
+    "gal_malaysia_talk": "Wayang Kulit Kelantan (Kelantan အရိပ်ရုပ်သေး &mdash; tok dalang ဆရာကြီး၏ ဖျော်ဖြေမှုဟန်)",
+    "gal_indonesia_h": "🇮🇩 အင်ဒိုနီးရှား",
+    "gal_indonesia_talk": "&ldquo;From Shadow to Living Body&rdquo; (အရိပ်မှ အသက်ရှိခန္ဓာသို့ &mdash; Wayang Kulit နှင့် Wayang Wong ဆက်နွယ်မှု)",
+    "gal_philippines_h": "🇵🇭 ဖိလစ်ပိုင်",
+    "gal_philippines_talk": "&ldquo;Negotiating Lineage: Innovation and Tradition in Philippine Puppetry&rdquo; (ဖိလစ်ပိုင် ရုပ်သေးပညာတွင် ဆန်းသစ်မှုနှင့် အစဉ်အလာ)",
+    "gal_awards_h": "🏆 ဂုဏ်ပြုဆုပြားနှင့် ရုပ်သေးပြခန်းလေး",
+    "gal_awards_talk": "ဖိတ်ကြားဟောပြောသူများကို ဂုဏ်ပြုဆုပြားများ ပေးအပ်ခဲ့ပြီး၊ တက်ရောက်သူများက အာဆီယံ ရုပ်သေးပြခန်းလေးကို လှည့်လည်ကြည့်ရှုခဲ့ကြပါတယ်",
+    "gal_cap_award_group": "ဦးခင်မောင်ထွေး (အနီရင့်ရောင် ရိုးရာဝတ်စုံ) က ဖိတ်ကြားဟောပြောသူများနှင့်အတူ ဂုဏ်ပြုဆုပြား ကိုင်ဆောင်ထားစဉ်",
+    "gal_cap_plaques": "ဖိတ်ကြားဟောပြောသူများအတွက် ဂုဏ်ပြုဆုပြားများ",
+    "gal_cap_exhib1": "မြန်မာ့ မင်းသား၊ မင်းသမီးနှင့် ဇော်ဂျီ ကြိုးဆွဲရုပ်သေးများကို ဧည့်သည်များ ဓာတ်ပုံရိုက်နေစဉ်",
+    "gal_cap_exhib2": "မြန်မာရုပ်သေး စင်နားတွင်",
+    "gal_cap_exhib3": "ရုပ်သေးပြခန်းလေး",
+    "gal_cap_exhib4": "ပြသထားသော မြန်မာ့ ကြိုးဆွဲရုပ်သေးများ",
+    "gal_cap_exhib5": "ထိုင်း rod ရုပ်သေးနှင့် wayang kulit အရိပ်ရုပ်သေးများ",
+    "gal_cap_exhib6": "တရုတ် glove ရုပ်သေးများ",
+    "gal_cap_exhib7": "ကမ္ဘောဒီးယား Sbek Thom သားရေအရိပ်ရုပ်သေးကြီးများ",
     "foot_home": "&larr; ပင်မစာမျက်နှာသို့ ပြန်သွားရန်",
     "foot_pq": "လတ်တလော ထူးခြားချက် &mdash; Phu Quoc နိုင်ငံတကာ ရုပ်သေးပွဲတော်မှာ ရွှေတံဆိပ် &rarr;",
     "foot_copy": "Designed &amp; Modernized with Puppetry Art Elegance <br> &copy; 2026 Htwe Oo Myanmar"
